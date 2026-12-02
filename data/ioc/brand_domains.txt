@@ -705,6 +705,7 @@ coinbase	153750coinbase.com
 coinbase	154829coinbase.com
 coinbase	156743coinbase.com
 coinbase	157823coinbase.com
+coinbase	158971coinbase.com
 coinbase	159184coinbase.com
 coinbase	159185coinbase.com
 coinbase	159338coinbase.com
@@ -729,6 +730,7 @@ coinbase	169496coinbase.com
 coinbase	169825coinbase.com
 coinbase	17148coinbase.com
 coinbase	172446coinbase.com
+coinbase	172849coinbase.com
 coinbase	172943coinbase.com
 coinbase	173395coinbase.com
 coinbase	173462coinbase.com
@@ -747,7 +749,6 @@ coinbase	183622coinbase.com
 coinbase	18397coinbase.com
 coinbase	184529coinbase.com
 coinbase	18456789-coinbase.com
-coinbase	184613coinbase.com
 coinbase	184705coinbase.com
 coinbase	184772coinbase.com
 coinbase	184994coinbase.com
@@ -797,7 +798,6 @@ coinbase	208648coinbase.com
 coinbase	209110coinbase.com
 coinbase	214622coinbase.com
 coinbase	214993coinbase.com
-coinbase	218412coinbase.com
 wallet	114229-wallet.com
 wallet	1amwallet.com
 wallet	1amwallet.xyz
@@ -1717,6 +1717,7 @@ crypto	578392-crypto.com
 crypto	583131crypto.com
 crypto	585621crypto.com
 crypto	5896249-crypto.com
+crypto	592614crypto.com
 crypto	59381-crypto.com
 crypto	597601-crypto.com
 crypto	61041crypto.com
@@ -1797,7 +1798,6 @@ crypto	949837crypto.com
 crypto	95489-crypto.com
 crypto	971527-crypto.com
 crypto	975100-crypto.com
-crypto	980100-crypto.com
 swap	0x0-token-swap.com
 swap	0xswaps.xyz
 swap	11amaswap.icu
@@ -1919,12 +1919,16 @@ swap	c0wswap-v3.com
 swap	caacaoswap.app
 swap	caacoswap.app
 swap	caacoswap.run
+swap	caaoswap.app
+swap	cacaaoswap.app
 swap	cacaooswap.app
+swap	cacaosswap.app
 swap	cacaoswap.ink
 swap	cacaoswap.org
 swap	cacaoswapp.app
 swap	cacaswap.app
 swap	caccaoswap.app
+swap	cacoaswap.app
 swap	cacoswap.app
 swap	cal-swaps.com
 swap	calv-swaps.com
@@ -1936,6 +1940,7 @@ swap	cardtoswap.app
 swap	carnelot-swap.ink
 swap	carrotswap.org
 swap	ccaaoswap.app
+swap	ccacaoswap.app
 swap	ccaoswap.app
 swap	ccswap.pro
 swap	ceotswap.ink
@@ -1993,11 +1998,6 @@ swap	daoswap.run
 swap	daoswap.team
 swap	dapps-uniswap.com
 swap	darkswap.fun
-swap	dashboardpancakeswap.finance
-swap	dayproswap.live
-swap	debirdge-swap.ink
-swap	debridge-finance-instant-cross-chain-swaps-and-transfers.com
-swap	debridge-finance-instant-cross-chain-swaps-and-transfers.org
 trust	1trusted.live
 trust	1win-trust2026.icu
 trust	1win-trustworthy.icu
@@ -2549,6 +2549,7 @@ update	clayerupdate.live
 update	cleanmac-update.com
 update	clearvia-update.com
 update	clearvia-update.icu
+update	cllm1ssi0nupdate0.info
 update	clubx-updates.live
 update	clupdate0assesment00.info
 update	co-updated-new.com
@@ -2597,7 +2598,6 @@ update	data-update.info
 update	dataupdatesession.com
 update	daten-update.info
 update	datenupdate-elster.com
-update	dbridgeupdate.live
 token	0x0-token-swap.com
 token	1fueliotoken.life
 token	1win-token.info
@@ -2629,6 +2629,7 @@ token	aml-token.app
 token	aml-token.org
 token	amltoken.org
 token	amltokenbot.org
+token	analysistoken.com
 token	antixclaimtoken.info
 token	apetokenclaim.live
 token	app-bbva-tokenmovil-net.cash
@@ -2797,7 +2798,6 @@ token	empresas-netcash-bbva-token.com
 token	enrollrtoken.world
 token	eo-token.com
 token	es-bbva-token-movil-es-net.cash
-token	es-bbva-token-movil-net.cash
 kraken	076261-kraken.com
 kraken	097414kraken.com
 kraken	098432-kraken.com
@@ -2864,6 +2864,7 @@ kraken	429758kraken.com
 kraken	462847kraken.com
 kraken	464820kraken.com
 kraken	475123-krakenportal.com
+kraken	481663kraken.com
 kraken	4827193-kraken.com
 kraken	493522-kraken.com
 kraken	4kraken.com
@@ -2997,7 +2998,6 @@ kraken	kraken-18--at.com
 kraken	kraken-18.com
 kraken	kraken-184807.com
 kraken	kraken-19.net
-kraken	kraken-2.com
 account	1win-2026bestaccount.com
 account	1win-account2026.com
 account	1win-accountbeast2026.com
@@ -3907,6 +3907,7 @@ bridge	casinobonusbridge.com
 bridge	cctpbridge.app
 bridge	ceelrbridge.run
 bridge	cewbridge.com
+bridge	chain-bridge52323.xyz
 bridge	charlesbridgeadvisory.com
 bridge	chatbridgekins.live
 bridge	claims-debridge.live
@@ -3997,4 +3998,3 @@ bridge	hifibridge.network
 bridge	horizonworks-stonebridge.tech
 bridge	hub-platform-digitalbridge-ch.info
 bridge	hyper-bridgenetworks.xyz
-bridge	hyperbridge-network.xyz
