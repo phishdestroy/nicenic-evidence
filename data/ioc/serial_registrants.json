@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "count": 50,
   "registrants": [
     {
       "email": "info@stroykatalog.ru",
-      "count": 111,
+      "count": 107,
       "domains": [
         "aristokraken.com",
         "druglink-darknet.com",
@@ -64,8 +64,6 @@
         "krkn90.com",
         "mega2o2nde2gzktxse2fesqpyfeoma72qmvk3fcip2l3uv3tbn5mad.com",
         "mega2olipdgn3zpmm6fjcl2jfeweyy7gjuzrs3mja7nkdu7lfyd.com",
-        "mrdarknetmarkets.com",
-        "onionmarkets-darknet.com",
         "sdlon1.cc",
         "sdlon10.cc",
         "sdlon11.cc",
@@ -105,7 +103,9 @@
         "slonj10.cc",
         "slonj11.cc",
         "slonj2.cc",
-        "slonj3.cc"
+        "slonj3.cc",
+        "slonj5.cc",
+        "slonj6.cc"
       ]
     },
     {
@@ -318,7 +318,7 @@
     },
     {
       "email": "legal@northernlightsltd.com",
-      "count": 39,
+      "count": 41,
       "domains": [
         "10029jojobet.com",
         "1015matbet.com",
@@ -332,6 +332,7 @@
         "1157betgit.com",
         "1158betgit.com",
         "1159betgit.com",
+        "1162betgit.com",
         "1329vdcasino.com",
         "1452ilbet.com",
         "1600betpark.com",
@@ -358,7 +359,8 @@
         "p0kerklas754.com",
         "pulibel1368.com",
         "pulibel1369.com",
-        "setrabet-guncel.icu"
+        "setrabet-guncel.icu",
+        "vdcasino329.com"
       ]
     },
     {
@@ -451,7 +453,7 @@
     },
     {
       "email": "complaints@gaminglicences.com",
-      "count": 32,
+      "count": 33,
       "domains": [
         "5gringostop-au.com",
         "5gringosvip-au.com",
@@ -465,6 +467,7 @@
         "casinawin-it.com",
         "emubet-au.com",
         "emuplay-au.com",
+        "fastpaycan.com",
         "fortunacasinoplay-es.com",
         "freshgira-es.com",
         "frumziviva-es.com",
@@ -485,42 +488,6 @@
         "voxmax-pt.com",
         "winspiritvip-au.com",
         "wolfwinnertop-au.com"
-      ]
-    },
-    {
-      "email": "support@lizaro.com",
-      "count": 30,
-      "domains": [
-        "2026casino.vip",
-        "au-lizarocasino.com",
-        "bookmakers-stranieri-italia.com",
-        "bookmakers-stranieri.com",
-        "bookmakers-stranieri.net",
-        "directartactionuk.com",
-        "giftedpurl.com",
-        "gregpgv.com",
-        "lizaro-italy.com",
-        "lizaro-kaszino.com",
-        "lizaro-poland.com",
-        "lizaro.pro",
-        "lizarobet-gr.com",
-        "lizarocasino-uk.pro",
-        "lizarofrance.com",
-        "lizarogames-ar.com",
-        "lizarogames-ca.com",
-        "lizarohu.com",
-        "lizarohungary.com",
-        "lizaros-uk.com",
-        "lizarotop-cz.com",
-        "lizarotop-quebec.com",
-        "lizarouk.net",
-        "lizarovip-de.com",
-        "lizarowin-au.com",
-        "lizarowin-pl.com",
-        "migliori-bookmakers-stranieri.com",
-        "mrmathias.com",
-        "oopslikit.com",
-        "uk-lizarocasino.net"
       ]
     },
     {
@@ -557,40 +524,6 @@
         "koincraddle.com",
         "ocincraddle.com",
         "oincraddle.com"
-      ]
-    },
-    {
-      "email": "support@zomro.com",
-      "count": 28,
-      "domains": [
-        "brivatarni.online",
-        "eluxakro.online",
-        "fastbite.delivery",
-        "fexomora.online",
-        "fexoplano.online",
-        "fexovartel.online",
-        "flomzu.delivery",
-        "krasovelo.online",
-        "kribly.delivery",
-        "krovanic.online",
-        "mupfex.delivery",
-        "nuxaris.online",
-        "nuxidazor.online",
-        "plavistat.online",
-        "plavixora.online",
-        "quibla.delivery",
-        "skavro.delivery",
-        "teldonuxi.online",
-        "tranvo.delivery",
-        "varnox.delivery",
-        "veklabriva.online",
-        "veltomark.online",
-        "vobliport.online",
-        "yelvanor.online",
-        "zaltomuro.online",
-        "zebrika.online",
-        "zorvex.delivery",
-        "zunifelsa.online"
       ]
     },
     {
@@ -696,6 +629,39 @@
       ]
     },
     {
+      "email": "support@lizaro.com",
+      "count": 27,
+      "domains": [
+        "2026casino.vip",
+        "au-lizarocasino.com",
+        "bookmakers-stranieri.net",
+        "directartactionuk.com",
+        "giftedpurl.com",
+        "gregpgv.com",
+        "lizaro-italy.com",
+        "lizaro-kaszino.com",
+        "lizaro-poland.com",
+        "lizaro.pro",
+        "lizarobet-gr.com",
+        "lizarocasino-uk.pro",
+        "lizarofrance.com",
+        "lizarogames-ar.com",
+        "lizarogames-ca.com",
+        "lizarohu.com",
+        "lizarohungary.com",
+        "lizaros-uk.com",
+        "lizarotop-cz.com",
+        "lizarotop-quebec.com",
+        "lizarouk.net",
+        "lizarovip-de.com",
+        "lizarowin-au.com",
+        "lizarowin-pl.com",
+        "mrmathias.com",
+        "oopslikit.com",
+        "uk-lizarocasino.net"
+      ]
+    },
+    {
       "email": "support@dragonia.com",
       "count": 26,
       "domains": [
@@ -725,6 +691,69 @@
         "proton1985.com",
         "vapelikit.com",
         "virtus3-projekti.com"
+      ]
+    },
+    {
+      "email": "support@crhelpdesk.com",
+      "count": 26,
+      "domains": [
+        "actitonwin-fr.com",
+        "blackjackballroomcasino-quebec.com",
+        "capitaine-cook-casino-canada.com",
+        "captaincookscasinowin-ca.com",
+        "captaincookz.com",
+        "captainspin-ca.com",
+        "casinoclassicbet-fr.com",
+        "casinoklassicca.com",
+        "claptonunplugged.com",
+        "classicvip-ca.com",
+        "colosseumca.com",
+        "colosseumvip-ca.com",
+        "cosmocasinos-nz.com",
+        "goldentiger-quebec.com",
+        "goldentigertop-ca.com",
+        "grandmondialcasinobet-ca.com",
+        "kingdom-casinos-nz.com",
+        "luxury-casinos-nz.com",
+        "luxurycasinos-canada.com",
+        "nostalgia-ca.com",
+        "playerspalacewin-ca.com",
+        "quatrocasinos-nz.com",
+        "villento-canada.net",
+        "yukon-gold-casinos-nz.com",
+        "yukongoldcasinos-canada.com",
+        "yukongoldz.com"
+      ]
+    },
+    {
+      "email": "support@zomro.com",
+      "count": 25,
+      "domains": [
+        "fastbite.delivery",
+        "fexomora.online",
+        "fexoplano.online",
+        "fexovartel.online",
+        "flomzu.delivery",
+        "krasovelo.online",
+        "kribly.delivery",
+        "krovanic.online",
+        "nuxaris.online",
+        "nuxidazor.online",
+        "plavistat.online",
+        "plavixora.online",
+        "private-v2.com",
+        "quibla.delivery",
+        "teldonuxi.online",
+        "tranvo.delivery",
+        "varnox.delivery",
+        "veklabriva.online",
+        "veltomark.online",
+        "vobliport.online",
+        "yelvanor.online",
+        "zaltomuro.online",
+        "zebrika.online",
+        "zorvex.delivery",
+        "zunifelsa.online"
       ]
     },
     {
@@ -819,61 +848,32 @@
       ]
     },
     {
-      "email": "support@caser.gg",
+      "email": "disputes@egis-adr.com",
       "count": 23,
       "domains": [
-        "1caser.net",
-        "2caser.com",
-        "3caser.com",
-        "caaser.com",
-        "caaser.net",
-        "casercaser.com",
-        "casercaser.net",
-        "casercs.com",
-        "casere.net",
-        "caserltd.com",
-        "caserr.net",
-        "casrr.net",
-        "ccaser.com",
-        "ccaser.net",
-        "ceser.net",
-        "cs2caser.com",
-        "csaer.com",
-        "csaer.net",
-        "cscaser.com",
-        "getcaser.com",
-        "r-case.com",
-        "rucaser.com",
-        "rucaser.net"
-      ]
-    },
-    {
-      "email": "marketing@caser.gg",
-      "count": 23,
-      "domains": [
-        "1caser.net",
-        "2caser.com",
-        "3caser.com",
-        "caaser.com",
-        "caaser.net",
-        "casercaser.com",
-        "casercaser.net",
-        "casercs.com",
-        "casere.net",
-        "caserltd.com",
-        "caserr.net",
-        "casrr.net",
-        "ccaser.com",
-        "ccaser.net",
-        "ceser.net",
-        "cs2caser.com",
-        "csaer.com",
-        "csaer.net",
-        "cscaser.com",
-        "getcaser.com",
-        "r-case.com",
-        "rucaser.com",
-        "rucaser.net"
+        "5gringostop-de.com",
+        "7bitcasinos-canada.com",
+        "bitkingzplay-au.com",
+        "bitkingzwin-au.com",
+        "bohocan.com",
+        "bohospin-ca.com",
+        "bulldogclubcanada.net",
+        "extremespin-au.com",
+        "fairspincasinopt.com",
+        "fairspincz.com",
+        "luckyelfaussie.com",
+        "reelsonbet-au.com",
+        "rubyreelsbet-ca.com",
+        "rubyreelsvip-quebec.com",
+        "rubyreelswin-au.com",
+        "staywin-ca.com",
+        "vegastarsonline-casino.com",
+        "winna-it.com",
+        "winnagames-au.com",
+        "winnagames-de.com",
+        "winnatop-ca.com",
+        "winnavip-quebec.com",
+        "woocasinos-nz.com"
       ]
     },
     {
@@ -930,62 +930,6 @@
         "rtplivepro.com",
         "timstorms.net",
         "tototototo.to"
-      ]
-    },
-    {
-      "email": "disputes@egis-adr.com",
-      "count": 22,
-      "domains": [
-        "5gringostop-de.com",
-        "7bitcasinos-canada.com",
-        "bitkingzplay-au.com",
-        "bitkingzwin-au.com",
-        "bohospin-ca.com",
-        "bulldogclubcanada.net",
-        "extremespin-au.com",
-        "fairspincasinopt.com",
-        "fairspincz.com",
-        "luckyelfaussie.com",
-        "reelsonbet-au.com",
-        "rubyreelsbet-ca.com",
-        "rubyreelsvip-quebec.com",
-        "rubyreelswin-au.com",
-        "staywin-ca.com",
-        "vegastarsonline-casino.com",
-        "winna-it.com",
-        "winnagames-au.com",
-        "winnagames-de.com",
-        "winnatop-ca.com",
-        "winnavip-quebec.com",
-        "woocasinos-nz.com"
-      ]
-    },
-    {
-      "email": "support@crhelpdesk.com",
-      "count": 22,
-      "domains": [
-        "actitonwin-fr.com",
-        "blackjackballroomcasino-quebec.com",
-        "capitaine-cook-casino-canada.com",
-        "captaincookscasinowin-ca.com",
-        "captainspin-ca.com",
-        "casinoclassicbet-fr.com",
-        "claptonunplugged.com",
-        "classicvip-ca.com",
-        "colosseumvip-ca.com",
-        "cosmocasinos-nz.com",
-        "goldentiger-quebec.com",
-        "goldentigertop-ca.com",
-        "grandmondialcasinobet-ca.com",
-        "kingdom-casinos-nz.com",
-        "luxury-casinos-nz.com",
-        "luxurycasinos-canada.com",
-        "nostalgia-ca.com",
-        "playerspalacewin-ca.com",
-        "quatrocasinos-nz.com",
-        "villento-canada.net",
-        "yukon-gold-casinos-nz.com",
-        "yukongoldcasinos-canada.com"
       ]
     },
     {
@@ -1183,6 +1127,60 @@
       ]
     },
     {
+      "email": "support@caser.gg",
+      "count": 21,
+      "domains": [
+        "1caser.net",
+        "2caser.com",
+        "3caser.com",
+        "caaser.com",
+        "caaser.net",
+        "casercaser.com",
+        "casercaser.net",
+        "casercs.com",
+        "casere.net",
+        "caserltd.com",
+        "caserr.net",
+        "casrr.net",
+        "ccaser.com",
+        "ceser.net",
+        "cs2caser.com",
+        "csaer.com",
+        "csaer.net",
+        "cscaser.com",
+        "getcaser.com",
+        "rucaser.com",
+        "rucaser.net"
+      ]
+    },
+    {
+      "email": "marketing@caser.gg",
+      "count": 21,
+      "domains": [
+        "1caser.net",
+        "2caser.com",
+        "3caser.com",
+        "caaser.com",
+        "caaser.net",
+        "casercaser.com",
+        "casercaser.net",
+        "casercs.com",
+        "casere.net",
+        "caserltd.com",
+        "caserr.net",
+        "casrr.net",
+        "ccaser.com",
+        "ceser.net",
+        "cs2caser.com",
+        "csaer.com",
+        "csaer.net",
+        "cscaser.com",
+        "getcaser.com",
+        "rucaser.com",
+        "rucaser.net"
+      ]
+    },
+    {
       "email": "security@1win.xyz",
       "count": 21,
       "domains": [
@@ -1207,6 +1205,31 @@
         "1wins-vietnam.com",
         "1winsingapore.com",
         "yangsfitnesscenter.com"
+      ]
+    },
+    {
+      "email": "support@stake.com",
+      "count": 19,
+      "domains": [
+        "droptheboss.org",
+        "stake-casino-kz.com",
+        "stake-casinoonline-arg.com",
+        "stake-nz.com",
+        "stake-pakistan.com",
+        "stake-spain.net",
+        "stakebet-bd.com",
+        "stakebetting-canada.com",
+        "stakecasino-ar.net",
+        "stakecasino-arg.com",
+        "stakecasinoonline-argentina.net",
+        "stakecasinoonlineargentina.net",
+        "stakefortuna-ar.com",
+        "stakegames-ca.com",
+        "stakemax-au.com",
+        "stakeonlinecasino-argentina.net",
+        "stakespin-ar.com",
+        "stakevip-mx.com",
+        "stakewin-cl.com"
       ]
     },
     {
@@ -1355,6 +1378,30 @@
       ]
     },
     {
+      "email": "support@shuffle.com",
+      "count": 18,
+      "domains": [
+        "au-shufflecasino.com",
+        "shubfle.com",
+        "shucfle.com",
+        "shuefle.com",
+        "shufble.com",
+        "shufcle.com",
+        "shufele.com",
+        "shuffiecasino-ca.com",
+        "shuffle-es.com",
+        "shuffle1011.com",
+        "shuffleca.com",
+        "shufrle.com",
+        "shuftle.com",
+        "shufvle.com",
+        "shugfle.com",
+        "shurfle.com",
+        "shutfle.com",
+        "shuvfle.com"
+      ]
+    },
+    {
       "email": "support@nv.casino",
       "count": 17,
       "domains": [
@@ -1378,76 +1425,8 @@
       ]
     },
     {
-      "email": "hello@quill.studio",
-      "count": 17,
-      "domains": [
-        "snycswap.xyz",
-        "syncawap.xyz",
-        "synccswap.xyz",
-        "syncsap.xyz",
-        "syncsawp.xyz",
-        "syncswa.xyz",
-        "syncswaap.xyz",
-        "syncswp.xyz",
-        "syncswpa.xyz",
-        "syncwsap.xyz",
-        "synncswap.xyz",
-        "synscwap.xyz",
-        "synvswap.xyz",
-        "synxswap.xyz",
-        "syyncswap.xyz",
-        "yncswap.xyz",
-        "ysncswap.xyz"
-      ]
-    },
-    {
-      "email": "support@shuffle.com",
-      "count": 17,
-      "domains": [
-        "au-shufflecasino.com",
-        "shubfle.com",
-        "shucfle.com",
-        "shuefle.com",
-        "shufble.com",
-        "shufcle.com",
-        "shufele.com",
-        "shuffiecasino-ca.com",
-        "shuffle-es.com",
-        "shuffle1011.com",
-        "shufrle.com",
-        "shuftle.com",
-        "shufvle.com",
-        "shugfle.com",
-        "shurfle.com",
-        "shutfle.com",
-        "shuvfle.com"
-      ]
-    },
-    {
-      "email": "support@stake.com",
-      "count": 16,
-      "domains": [
-        "droptheboss.org",
-        "stake-casino-kz.com",
-        "stake-nz.com",
-        "stake-pakistan.com",
-        "stake-spain.net",
-        "stakebet-bd.com",
-        "stakebetting-canada.com",
-        "stakecasino-ar.net",
-        "stakecasino-arg.com",
-        "stakefortuna-ar.com",
-        "stakegames-ca.com",
-        "stakemax-au.com",
-        "stakeonlinecasino-argentina.net",
-        "stakespin-ar.com",
-        "stakevip-mx.com",
-        "stakewin-cl.com"
-      ]
-    },
-    {
       "email": "support@slotsvader.com",
-      "count": 16,
+      "count": 17,
       "domains": [
         "casino-slotsvader-portugal.com",
         "play-slotsvader-norway.com",
@@ -1459,12 +1438,57 @@
         "slotsvader-norway.net",
         "slotsvader-portugal.net",
         "slotsvader.guru",
+        "slotsvaderbonuslatvia.com",
         "slotsvadercasinohr.com",
         "slotsvaderfi.com",
         "slotsvaderhr.com",
         "slotsvaderswiss.com",
         "win-slotsvader-norway.com",
         "win-slotsvader-portugal.com"
+      ]
+    },
+    {
+      "email": "support@dinodrop.org",
+      "count": 16,
+      "domains": [
+        "ddinodrop.com",
+        "dino-drop.org",
+        "dinodop.com",
+        "dinodrope.com",
+        "dinodropp.com",
+        "dinodrops.net",
+        "dinoodrop.com",
+        "dinordrop.com",
+        "dinosadrop.com",
+        "dinosaur-drop.com",
+        "drop-dino.com",
+        "drop-dino.net",
+        "dropdino.net",
+        "dropdinos.com",
+        "dropdinos.net",
+        "dropdinoz.com"
+      ]
+    },
+    {
+      "email": "support@dinodrop.io",
+      "count": 16,
+      "domains": [
+        "ddinodrop.com",
+        "dino-drop.org",
+        "dinodop.com",
+        "dinodrope.com",
+        "dinodropp.com",
+        "dinodrops.net",
+        "dinoodrop.com",
+        "dinordrop.com",
+        "dinosadrop.com",
+        "dinosaur-drop.com",
+        "drop-dino.com",
+        "drop-dino.net",
+        "dropdino.net",
+        "dropdinos.com",
+        "dropdinos.net",
+        "dropdinoz.com"
       ]
     },
     {
@@ -1486,6 +1510,27 @@
         "slotsvaderswiss.com",
         "win-slotsvader-norway.com",
         "win-slotsvader-portugal.com"
+      ]
+    },
+    {
+      "email": "hello@quill.studio",
+      "count": 15,
+      "domains": [
+        "snycswap.xyz",
+        "syncawap.xyz",
+        "synccswap.xyz",
+        "syncsap.xyz",
+        "syncsawp.xyz",
+        "syncswa.xyz",
+        "syncswaap.xyz",
+        "syncswp.xyz",
+        "syncswpa.xyz",
+        "syncwsap.xyz",
+        "synscwap.xyz",
+        "synvswap.xyz",
+        "syyncswap.xyz",
+        "yncswap.xyz",
+        "ysncswap.xyz"
       ]
     },
     {
@@ -1548,46 +1593,6 @@
         "rainbetvip-au.com",
         "spiritgames-au.com",
         "theresaanzaldua.com"
-      ]
-    },
-    {
-      "email": "support@dudespin.com",
-      "count": 14,
-      "domains": [
-        "abysse-tech.com",
-        "baystatelocal.com",
-        "dudespin-hungary.com",
-        "dudespin-italy.net",
-        "dudespin-portugal.com",
-        "dudespingo-cz.com",
-        "dudespinwin-de.com",
-        "dudespinwin-it.com",
-        "dudewin-ca.com",
-        "dudewin-pl.com",
-        "encontrosdaeira.com",
-        "fastfixuae.com",
-        "muzigyasa.com",
-        "zonaspeed.com"
-      ]
-    },
-    {
-      "email": "support@changelly.com",
-      "count": 14,
-      "domains": [
-        "chahgelly.com",
-        "changejly.com",
-        "changekly.com",
-        "changeljy.com",
-        "changellh.com",
-        "changellj.com",
-        "changelly.wtf",
-        "changelmy.com",
-        "changemly.com",
-        "changflly.com",
-        "chqngelly.com",
-        "chzngelly.com",
-        "cuangelly.com",
-        "czangelly.com"
       ]
     }
   ]
