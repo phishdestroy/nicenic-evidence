@@ -250,6 +250,7 @@
       "acesso-clientes-login.com",
       "acesso-login-consultas.com",
       "activitylogins.com",
+      "advanzia-login.com",
       "airobot-login.com",
       "airwallex-login.com",
       "airwallexlogin.com",
@@ -286,7 +287,6 @@
       "app-login-accesoweb.com",
       "app-login-clientes.com",
       "app-login-servicios.com",
-      "app-login-usuarios.com",
       "app-login.cloud",
       "app-login.website",
       "app-login3074.com",
@@ -416,6 +416,7 @@
       "aerodrome-claim.com",
       "aerodrome-claim.xyz",
       "ag-claim.info",
+      "ag-claims.app",
       "aibinance-claim.xyz",
       "allevmclaimsite.xyz",
       "allevmclaimsites.xyz",
@@ -536,7 +537,6 @@
       "claim-airdropkorprotocolfoundation.live",
       "claim-aitech.xyz",
       "claim-akedofun.xyz",
-      "claim-alexbecker.net",
       "claim-allocation.xyz",
       "claim-allocations.xyz",
       "claim-altura.trade",
@@ -700,6 +700,7 @@
       "139577coinbase.com",
       "139844coinbase.com",
       "140275coinbase.com",
+      "141957coinbase.com",
       "143758coinbase.com",
       "143774coinbase.com",
       "144244coinbase.com",
@@ -800,14 +801,13 @@
       "199274coinbase.com",
       "201282coinbase.com",
       "202871coinbase.com",
+      "203293coinbase.com",
       "203492coinbase.com",
       "2035491-coinbase.com",
       "205865coinbase.com",
       "206142coinbase.com",
       "207439coinbase.com",
-      "208648coinbase.com",
-      "209110coinbase.com",
-      "214622coinbase.com"
+      "208648coinbase.com"
     ],
     "wallet": [
       "114229-wallet.com",
@@ -882,7 +882,6 @@
       "atomicwalletscan.sbs",
       "atomicwalletweb.com",
       "auditready-wallet.cfd",
-      "audittrustwallet.info",
       "authwalletip.com",
       "axtercoldwallet.com",
       "babylonwallet.net",
@@ -963,7 +962,6 @@
       "bitwallet.vip",
       "blockchain-recoverywallet.com",
       "blockchainwalletassist.com",
-      "blockchainwalletinsure.com",
       "blockdag-desktopwalletinstaller.network",
       "blockhcainwallet.com",
       "blocksolutionwalletlive.xyz",
@@ -1009,7 +1007,9 @@
       "cakewalletdesktopapp.com",
       "cakewalletdesktops.live",
       "cakewalletlabs.com",
-      "cakewalletnews.press"
+      "cakewalletnews.press",
+      "cakewalletsdesktop.live",
+      "cakewalletsdesktops.live"
     ],
     "secure": [
       "0nlinesecure.info",
@@ -1116,6 +1116,7 @@
       "bmosecured2025.com",
       "bmosecured2026.com",
       "bmosecuredzone2026.com",
+      "bmosecureenroll.com",
       "bmoverifsecure.com",
       "bmozonesecure.com",
       "bnc-accessecure.com",
@@ -1148,6 +1149,7 @@
       "checksecurebmo1.online",
       "cibc-authentificationsecure.com",
       "cibc-secureaccess.com",
+      "cibc-secured-web.com",
       "cibc-securedaccess.com",
       "cibc-securedweb.com",
       "cibc-securetoken.com",
@@ -1209,9 +1211,7 @@
       "decentralized-secure-bank.com",
       "desjardins-securelogin.com",
       "desjardins-secureweb.com",
-      "desjardinssecure.com",
-      "duesecure.live",
-      "dupesecure.com"
+      "desjardinssecure.com"
     ],
     "ledger": [
       "01-ledger.com",
@@ -1243,6 +1243,7 @@
       "162574-ledger.com",
       "17-ledger.com",
       "17829ledger.com",
+      "1813832-ledger.com",
       "181817-ledger.com",
       "182712-ledger.com",
       "182871-ledger.com",
@@ -1261,7 +1262,6 @@
       "2939583-ledger.com",
       "29419133-ledger.com",
       "306002-ledger.com",
-      "3194199-ledger.com",
       "31949129-ledger.com",
       "3241266-ledger.com",
       "324233-ledger.com",
@@ -1321,6 +1321,7 @@
       "69437-ledger.com",
       "709207ledger.com",
       "710630-ledger.com",
+      "725247ledger.com",
       "78281-ledger.com",
       "792731ledger.com",
       "79351-ledger.com",
@@ -1412,8 +1413,7 @@
       "bip39-ledger.app",
       "blog-ledger.com",
       "blog-ledgersecurity.com",
-      "blog-viewledger.com",
-      "boisledgerco.pro"
+      "blog-viewledger.com"
     ],
     "support": [
       "029250-support.com",
@@ -1496,6 +1496,7 @@
       "arbuthnotlathamsupportchat.com",
       "artemisbet-support.icu",
       "arvestdirectsupport.icu",
+      "asbchatsupport.com",
       "asblivesupport.com",
       "asbsupportchat.com",
       "ascendexsupportsession.live",
@@ -1614,8 +1615,7 @@
       "cibconline-support.com",
       "cibcsupportalert.com",
       "cibcsupportcenter.com",
-      "cibcsupportclaim.com",
-      "cibcsupportonline.com"
+      "cibcsupportclaim.com"
     ],
     "crypto": [
       "002271-crypto.com",
@@ -1725,8 +1725,6 @@
       "525346-crypto.com",
       "52938-crypto.com",
       "532218-crypto.com",
-      "537814-crypto.com",
-      "537814crypto.com",
       "543544crypto.com",
       "544846crypto.com",
       "549385crypto.com",
@@ -1796,6 +1794,7 @@
       "873683-crypto.com",
       "87376-crypto.com",
       "874165-crypto.com",
+      "87429-crypto.com",
       "874362-crypto.com",
       "878819-crypto.com",
       "878901-crypto.com",
@@ -1817,7 +1816,8 @@
       "936714-crypto.com",
       "94738help-secure-crypto.com",
       "949837crypto.com",
-      "95489-crypto.com"
+      "95489-crypto.com",
+      "971527-crypto.com"
     ],
     "swap": [
       "0x0-token-swap.com",
@@ -1986,6 +1986,7 @@
       "clicknswap.app",
       "clioswap.net",
       "clioswap.sbs",
+      "clloswap.net",
       "cloiswap.pro",
       "coinswap.lol",
       "com-swap.pro",
@@ -2018,8 +2019,7 @@
       "dailyswap.org",
       "daoswap.team",
       "dapps-uniswap.com",
-      "darkswap.fun",
-      "dashboardpancakeswap.finance"
+      "darkswap.fun"
     ],
     "trust": [
       "1trusted.live",
@@ -2064,12 +2064,12 @@
       "app-trustpad.biz",
       "app-trustpade.com",
       "app-trustpade.net",
+      "app-trustpade.org",
       "app-trustpade.xyz",
       "app-trustpads.xyz",
       "apply-trustcard.app",
       "assetstrust.cfd",
       "atlantrix-trust.com",
-      "audittrustwallet.info",
       "aurictrustbank.com",
       "authenticate-trustpilot.com",
       "averistrust.com",
@@ -2497,7 +2497,6 @@
       "ark-insupdates.live",
       "army-updates.live",
       "arrangementupdate-docu.info",
-      "arriver-updates.com",
       "ascess-docupdate.info",
       "asscesdocuupdate.info",
       "assessment-2026-updates.cfd",
@@ -2625,7 +2624,8 @@
       "data-update.info",
       "dataupdatesession.com",
       "daten-update.info",
-      "datenupdate-elster.com"
+      "datenupdate-elster.com",
+      "dbridgeupdate.live"
     ],
     "token": [
       "0x0-token-swap.com",
@@ -2679,7 +2679,6 @@
       "assets-tokens.com",
       "astertoken.info",
       "atualizartoken.digital",
-      "autenticartoken.digital",
       "autorizatoken.com",
       "axisrobotics-token.com",
       "axisrobotics-token.xyz",
@@ -2827,7 +2826,8 @@
       "enrollrtoken.world",
       "eo-token.com",
       "es-bbva-token-movil-es-net.cash",
-      "es-bbva-token-movil-net.cash"
+      "es-bbva-token-movil-net.cash",
+      "esporttoken.live"
     ],
     "kraken": [
       "076261-kraken.com",
@@ -2903,7 +2903,6 @@
       "493522-kraken.com",
       "4kraken.com",
       "512928kraken.com",
-      "537814kraken.com",
       "549389kraken.com",
       "574441kraken.com",
       "58574kraken.com",
@@ -3017,7 +3016,6 @@
       "helpdesk-kraken.com",
       "history-kraken.com",
       "hold-kraken.com",
-      "home-kraken.com",
       "income-kraken.com",
       "k720529-kraken.com",
       "k720529kraken.com",
@@ -3025,11 +3023,13 @@
       "klirnet-zerkalo-kraken.icu",
       "kraken--17att.net",
       "kraken--krmp.net",
-      "kraken--ssylka.sbs",
       "kraken--tech.vip",
       "kraken-0.com",
       "kraken-14--at.net",
-      "kraken-17--at.net"
+      "kraken-17--at.net",
+      "kraken-18--at.com",
+      "kraken-18.com",
+      "kraken-184807.com"
     ],
     "account": [
       "1win-2026bestaccount.com",
@@ -3083,7 +3083,6 @@
       "account-interactivebrokers.com",
       "account-kalshi.com",
       "account-ledger.app",
-      "account-lock-crypto.com",
       "account-locking.com",
       "account-login-google.com",
       "account-login-id.app",
@@ -3231,7 +3230,8 @@
       "accountsupport-td.com",
       "accountsupports-td.com",
       "accountsvaultcrypto.com",
-      "accountverifcu.com"
+      "accountverifcu.com",
+      "accountverifi.com"
     ],
     "verify": [
       "500px-verify.com",
@@ -3241,6 +3241,7 @@
       "account-verify-etsy.com",
       "accountverify-x.com",
       "accountverifyvzw.com",
+      "accverify75-booking.com",
       "accverifyaifdic.digital",
       "affinityfcuverify.com",
       "aibverifyme.com",
@@ -3280,6 +3281,7 @@
       "btp-verify.com",
       "cachet-verify.app",
       "cachet-verify.com",
+      "captcha-verify.com",
       "cashproverifycall.com",
       "casinomilyon-2026verify.com",
       "casinoroyal-2026verify.com",
@@ -3317,6 +3319,7 @@
       "data-bofaverify.net",
       "dates-verify947832.com",
       "ddos-guard-verify.com",
+      "decubateverify.com",
       "depop-verify-order.info",
       "direct-verify.com",
       "discordverify.net",
@@ -3328,6 +3331,7 @@
       "ellipalverify.com",
       "ethverify.net",
       "faceit-status-verify.com",
+      "faceit-verify.com",
       "faceitmverify.com",
       "faceitverify.com",
       "firsthorizonverifycall.com",
@@ -3387,6 +3391,7 @@
       "land-verify.net",
       "ledger-deviceverify.com",
       "ledgerverify.app",
+      "lndbkverify2.live",
       "load-verify.com",
       "login-verify.org",
       "lukb-online-verify.com",
@@ -3428,12 +3433,7 @@
       "national-verify.com",
       "net-verify.com",
       "new-server-verify.com",
-      "newresetsverify.com",
-      "nfcu-verify00743.support",
-      "nymcuverify.support",
-      "official-swap-verify.com",
-      "onchainverify.live",
-      "onlineverifyportal.net"
+      "newresetsverify.com"
     ],
     "vault": [
       "1password-vault.info",
@@ -3552,6 +3552,7 @@
       "crypto-vault.finance",
       "crypto-vault.ltd",
       "cryptovault.sbs",
+      "cryptovault.win",
       "cryptovaultinvest.com",
       "ctfvault.info",
       "customer-vault.com",
@@ -3634,8 +3635,7 @@
       "hyper-vault.xyz",
       "hyper-vaults.xyz",
       "hyperfoundation-vault.xyz",
-      "hyperfoundationvault.xyz",
-      "hypevaults.xyz"
+      "hyperfoundationvault.xyz"
     ],
     "solana": [
       "1coinofsolana.com",
