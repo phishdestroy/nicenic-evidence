@@ -713,7 +713,6 @@ coinbase	159185coinbase.com
 coinbase	159338coinbase.com
 coinbase	160282coinbase.com
 coinbase	162661coinbase.com
-coinbase	162883coinbase.com
 coinbase	163394coinbase.com
 coinbase	163958coinbase.com
 coinbase	1639748-coinbase.com
@@ -798,6 +797,7 @@ coinbase	2035491-coinbase.com
 coinbase	205865coinbase.com
 coinbase	206142coinbase.com
 coinbase	207439coinbase.com
+coinbase	208648coinbase.com
 wallet	114229-wallet.com
 wallet	1amwallet.com
 wallet	1amwallet.xyz
@@ -1117,9 +1117,6 @@ secure	boasecurehelp.com
 secure	bov-3dsecure.com
 secure	breadsecure1ref.com
 secure	business-secure-auth.com
-secure	cache-secure.com
-secure	cachesecure.com
-secure	camrdennational-secure.info
 secure	canimpbcasecurepage.info
 secure	caterallensecure.com
 secure	cb-secure-recover.com
@@ -1198,6 +1195,9 @@ secure	de-secure.app
 secure	de-securego.app
 secure	decentralized-secure-bank.com
 secure	desjardins-securelogin.com
+secure	desjardins-secureweb.com
+secure	desjardinssecure.com
+secure	duesecure.live
 ledger	01-ledger.com
 ledger	0182778-ledger.com
 ledger	02-ledger.com
@@ -1271,7 +1271,6 @@ ledger	435221ledger.com
 ledger	4359328-ledger.com
 ledger	4498925-ledger.com
 ledger	482594-ledger.com
-ledger	4827193-ledger.com
 ledger	484419-ledger.com
 ledger	4913941-ledger.com
 ledger	4932949-ledger.com
@@ -1398,6 +1397,7 @@ ledger	binance-ledger.com
 ledger	bip39-ledger.app
 ledger	blog-ledger.com
 ledger	blog-ledgersecurity.com
+ledger	blog-viewledger.com
 crypto	002271-crypto.com
 crypto	023471crypto.com
 crypto	033431-crypto.com
@@ -1458,7 +1458,6 @@ crypto	285912-crypto.com
 crypto	288100-crypto.com
 crypto	291198-crypto.com
 crypto	292041-crypto.com
-crypto	294115-crypto.com
 crypto	294116-crypto.com
 crypto	294117-crypto.com
 crypto	294118-crypto.com
@@ -1598,6 +1597,7 @@ crypto	928503-crypto.com
 crypto	936714-crypto.com
 crypto	94738help-secure-crypto.com
 crypto	949837crypto.com
+crypto	95489-crypto.com
 support	029250-support.com
 support	0myidsupportdesk.live
 support	0nlinesupport.info
@@ -1630,7 +1630,6 @@ support	acs-24-support.com
 support	adminsupport.live
 support	adminsupportaxtes.com
 support	admirals-support.com
-support	agent-support-cb.com
 support	aiblivesupport.com
 support	aibsupportibb.com
 support	aibsupportlive.com
@@ -1798,6 +1797,7 @@ support	cibconline-support.com
 support	cibcsupportalert.com
 support	cibcsupportcenter.com
 support	cibcsupportclaim.com
+support	cibcsupportonline.com
 trust	1trusted.live
 trust	1win-trust2026.icu
 trust	1win-trustworthy.icu
@@ -1954,7 +1954,6 @@ trust	dapp-trustepads.xyz
 trust	dapp-trustpad.app
 trust	dapp-trustpad.info
 trust	dapp-trustpade.com
-trust	dapp-trustpade.net
 trust	dapp-trustpade.xyz
 trust	dapp-trustpads.xyz
 trust	darknettrust.com
@@ -1998,6 +1997,7 @@ trust	fundtrusty.com
 trust	galabet-trusted.com
 trust	gameofbet-2026trust.vip
 trust	gameofbet-trust2026.icu
+trust	gameofbet-trustworthy.vip
 swap	0x0-token-swap.com
 swap	0xswaps.xyz
 swap	11amaswap.icu
@@ -2708,7 +2708,6 @@ token	bullishdegentoken.com
 token	bullishdegentoken.info
 token	bunnitoken.live
 token	buyrealtoken.com
-token	buys-maxidogetoken.com
 token	candoratoken.live
 token	captchatoken.lat
 token	cartier-token.com
@@ -2798,6 +2797,7 @@ token	enrollrtoken.world
 token	eo-token.com
 token	es-bbva-token-movil-es-net.cash
 token	es-bbva-token-movil-net.cash
+token	esporttoken.live
 kraken	076261-kraken.com
 kraken	097414kraken.com
 kraken	098432-kraken.com
@@ -2869,7 +2869,6 @@ kraken	472188-kraken.com
 kraken	472188kraken.com
 kraken	475123-krakenportal.com
 kraken	481663kraken.com
-kraken	4827193-kraken.com
 kraken	493522-kraken.com
 kraken	4kraken.com
 kraken	512928kraken.com
@@ -2998,6 +2997,7 @@ kraken	kraken--17att.net
 kraken	kraken--krmp.net
 kraken	kraken--tech.vip
 kraken	kraken-0.com
+kraken	kraken-14--at.net
 account	1win-2026bestaccount.com
 account	1win-account2026.com
 account	1win-accountbeast2026.com
@@ -3172,7 +3172,6 @@ account	accounts-signin.com
 account	accounts-support-google.com
 account	accounts-team.live
 account	accounts-unchained.com
-account	accounts-verentro.com
 account	accounts-wordpress.com
 account	accountsa360.live
 account	accountsafety-x.com
@@ -3198,6 +3197,7 @@ account	accountsroblox.com
 account	accountstaetirilisuites.com
 account	accountsthegoogle.com
 account	accountsupport-td.com
+account	accountsupports-td.com
 vault	1password-vault.info
 vault	382741-coinbasevault.com
 vault	81914-vault-gemini.com
@@ -3215,6 +3215,7 @@ vault	af-atomicvault-2077.cyou
 vault	af-quantumvault-2077.cyou
 vault	af-vaultfusion-2077.cyou
 vault	af-vaultsystems-2077.cyou
+vault	afrivault-ai.net
 vault	afrivaultai.pro
 vault	allvaultclaims-blockchaindisbursal.live
 vault	anodosvault.com
@@ -3251,6 +3252,7 @@ vault	bemyvault.xyz
 vault	bidarenavault.com
 vault	biddsvault.com
 vault	bitpandavault.com
+vault	bitwarden-webvault.com
 vault	blockspherevault.com
 vault	blocksteelvault.com
 vault	blueplatevault.com
@@ -3396,8 +3398,6 @@ vault	hulkvault.pro
 vault	hulkvault.vip
 vault	hulkvault.xyz
 vault	hype-vaults.xyz
-vault	hyper-vault.xyz
-vault	hyper-vaults.xyz
 verify	500px-verify.com
 verify	access-verify.com
 verify	accessverify.pro
@@ -3489,6 +3489,7 @@ verify	direct-verify.com
 verify	discordverify.net
 verify	dmca-verify.com
 verify	dnm-verify.com
+verify	docuverify.online
 verify	dota2-verify.com
 verify	easyweb-onlineverify2fa.com
 verify	easywebtd4-verify.com
@@ -3597,7 +3598,6 @@ verify	nabverifydesk.com
 verify	national-verify.com
 verify	net-verify.com
 verify	new-server-verify.com
-verify	newresetsverify.com
 solana	1coinofsolana.com
 solana	1dreamsolana.com
 solana	2025-breakpoint-solana.com

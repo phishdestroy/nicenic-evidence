@@ -1,14 +1,14 @@
 {
   "month": "2026-12",
   "generated": "2026-12-08",
-  "total_domains": 397096,
-  "total_revenue": 2820222.72,
+  "total_domains": 397383,
+  "total_revenue": 2822446.85,
   "avg_reg_days": 507,
   "deployment_rate": 38.6,
-  "fresh_pct": 1.1,
+  "fresh_pct": 1.2,
   "unranked_pct": 99.6,
   "correlation_pct": 6.0,
-  "serial_registrants": 111,
+  "serial_registrants": 115,
   "top_tld": "com",
   "top_country": "US",
   "top_brand": "official"
