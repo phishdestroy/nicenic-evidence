@@ -165,5 +165,5 @@
     load('liveness-status.json').catch(function () { if (!raw) throw new Error('none'); return load(raw + 'liveness-status.json'); })
       .then(start).catch(function () {});
   }
-  if (document.readyState === 'complete') boot(); else window.addEventListener('load', boot);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
