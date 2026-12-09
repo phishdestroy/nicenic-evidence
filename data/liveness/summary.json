@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-09",
+  "domains": 397383,
+  "scanned": 248244,
+  "coverage": 0.6247,
+  "states": {
+    "NXDOMAIN": 94017,
+    "LIVE": 73711,
+    "NO_DNS": 48266,
+    "HTTP_ERROR": 28159,
+    "EMPTY": 3710,
+    "SUSPENDED": 274,
+    "PARKED": 74,
+    "CF_WARNING": 33
+  },
+  "new": 248244,
+  "died": 0,
+  "revived": 0,
+  "changed": 0,
+  "unscanned": 149139,
+  "pending_dead": 0,
+  "yield_seconds": 1885,
+  "shards": 5
+}
