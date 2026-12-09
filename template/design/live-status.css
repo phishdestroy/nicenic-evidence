@@ -1,0 +1,25 @@
+.pd-ls-bar{border:1px solid var(--bdr);border-radius:10px;background:var(--s1);padding:12px 14px;margin:0 0 12px;display:grid;gap:10px}
+.pd-ls-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:11px;color:var(--tx3)}
+.pd-ls-head strong{color:var(--tx);font-weight:600;font-size:12px}
+.pd-ls-head .pd-dot{background:var(--cy)}
+.pd-ls-links{margin-left:auto;display:flex;gap:12px}
+.pd-ls-links a{color:var(--cy);text-decoration:none;font-size:11px;white-space:nowrap}
+.pd-ls-seg{display:flex;flex-wrap:wrap;gap:6px}
+.pd-ls-btn{font:inherit;font-size:11px;padding:5px 10px;border-radius:6px;border:1px solid var(--bdr);background:#ffffff04;color:var(--tx2);cursor:pointer;font-variant-numeric:tabular-nums}
+.pd-ls-btn:hover{border-color:#3a4247;color:var(--tx)}
+.pd-ls-btn.on{border-color:var(--cy);color:var(--cy);background:#7de3cd12}
+.pd-ls-dlbtn{margin-left:auto}
+.pd-ls-badge{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:600;padding:2px 8px;border-radius:20px;border:1px solid;white-space:nowrap}
+.pd-ls-badge:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.pd-ls-online{color:#7de3cd;border-color:#7de3cd44;background:#7de3cd10}
+.pd-ls-challenge{color:#e8bd82;border-color:#e8bd8244;background:#e8bd8210}
+.pd-ls-resolves{color:#a6afb5;border-color:#a6afb544;background:#a6afb50c}
+.pd-ls-down{color:#6f7c83;border-color:#6f7c8344;background:transparent}
+.pd-ls-sub{font-size:10px;color:var(--tx3);margin-top:3px}
+.pd-ls-life{font-size:10px;color:var(--tx2);margin-top:2px;line-height:1.35;font-variant-numeric:tabular-nums}
+#tbody td:nth-child(6){min-width:150px}
+.pd-ls-none{font-size:10px;color:var(--tx3)}
+.pd-ls-now{font-size:10.5px;color:var(--tx2);margin-top:4px;line-height:1.4}
+.pd-ls-now b{font-weight:600;color:var(--cy);font-size:9.5px;letter-spacing:.4px;text-transform:uppercase;margin-right:2px}
+.tag.pd-ls-dl{background:#c5223722;color:#f48b85;border-color:#c5223744;font-size:9px;padding:1px 5px;margin:1px 2px 1px 0}
+@media (max-width:700px){.pd-ls-links{margin-left:0}.pd-ls-dlbtn{margin-left:0}}

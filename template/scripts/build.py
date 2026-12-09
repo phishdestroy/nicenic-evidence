@@ -137,6 +137,9 @@ def shell(s, name, title, content, original_scripts):
  append_markup(main,footer());append_markup(s.body,dialogs())
  for script in original_scripts:s.body.append(script)
  s.body.append(s.new_tag('script',src='assets/app.js',defer=''))
+ if name=='domains':
+  s.head.append(s.new_tag('link',rel='stylesheet',href='assets/live-status.css'))
+  s.body.append(s.new_tag('script',src='assets/live-status.js',defer=''))
  return s
 
 def build_index(s):
@@ -227,7 +230,7 @@ def build():
   if p.is_file() and p.suffix!='.html' and p.name not in ['_headers','robots.txt','sitemap.xml']:
    dst=OUT/p.relative_to(UP);dst.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,dst)
  shutil.copy2(ROOT/'LICENSE',OUT/'LICENSE')
- for name in ['theme.css','app.js','data-bridge.js']:
+ for name in ['theme.css','app.js','data-bridge.js','live-status.js','live-status.css']:
   shutil.copy2(ROOT/'design'/name,OUT/'assets'/name)
  (OUT/'assets'/'pd-mark.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 44"><rect width="40" height="44" rx="8" fill="#111416"/><path d="m20 5 13 5v10c0 9-13 18-13 18S7 29 7 20V10Z" fill="none" stroke="#7de3cd" stroke-width="2"/><path d="m13 21 5 5 9-11" fill="none" stroke="#7de3cd" stroke-width="3"/></svg>')
  search=[];preservation={}
