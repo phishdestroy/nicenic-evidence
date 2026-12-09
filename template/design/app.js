@@ -30,7 +30,7 @@
     if(page!=='index')return;
     var hash=decodeURIComponent(location.hash.slice(1))||'overview';
     var target=document.getElementById(hash);
-    var names=['overview','evidence','clusters','methodology','analytics','takedowns','resources'];
+    var names=['overview','evidence','clusters','methodology','analytics','resources'];
     var view=names.includes(hash)?hash:hash==='reports'?'overview':target&&target.closest('[data-view]')?target.closest('[data-view]').dataset.view:'overview';
     $$('[data-view]').forEach(function(s){s.hidden=s.dataset.view!==view;});
     $('.pd-intro').hidden=view!=='overview';
@@ -49,7 +49,7 @@
     window.addEventListener('hashchange',route);route();
   }
   var searchIndex=[], command=$('#pd-command'), commandInput=$('#pd-command-input'), results=$('#pd-command-results');
-  var defaultIndex=[{title:'Investigation overview',href:'index.html#overview',group:'Overview'},{title:'Investigation reports',href:'index.html#reports',group:'8 reports'},{title:'Evidence library',href:'index.html#evidence',group:'Original exhibits'},{title:'Live analytics',href:'index.html#analytics',group:'Live source data'},{title:'Takedown tracker',href:'index.html#takedowns',group:'Daily liveness'},{title:'IOC explorer',href:'feed-ioc.html',group:'Search domains'},{title:'IOC Domain List',href:'domains.html',group:'Domain report'},{title:'Operator clusters',href:'index.html#clusters',group:'Infrastructure'},{title:'Methodology',href:'index.html#methodology',group:'Research methods'},{title:'Downloads & mirrors',href:'index.html#resources',group:'Resources'}];
+  var defaultIndex=[{title:'Investigation overview',href:'index.html#overview',group:'Overview'},{title:'Investigation reports',href:'index.html#reports',group:'8 reports'},{title:'Evidence library',href:'index.html#evidence',group:'Original exhibits'},{title:'Live analytics',href:'index.html#analytics',group:'Live source data'},{title:'IOC explorer',href:'feed-ioc.html',group:'Search domains'},{title:'IOC Domain List',href:'domains.html',group:'Domain report'},{title:'Operator clusters',href:'index.html#clusters',group:'Infrastructure'},{title:'Methodology',href:'index.html#methodology',group:'Research methods'},{title:'Downloads & mirrors',href:'index.html#resources',group:'Resources'}];
   searchIndex=defaultIndex;
   fetch('assets/search-index.json').then(function(r){if(!r.ok)throw new Error('index');return r.json();}).then(function(data){searchIndex=defaultIndex.concat(data);}).catch(function(){});
   function renderSearch() {

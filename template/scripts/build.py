@@ -52,7 +52,7 @@ def make(tag, **attrs):
 def slug(text):
  return re.sub('[^a-z0-9]+','-',text.lower()).strip('-')
 
-NAV=[('WORKSPACE',[('Overview','index.html#overview','grid','overview'),('Investigation reports','index.html#reports','file','reports'),('Evidence library','index.html#evidence','fingerprint','evidence'),('Operator clusters','index.html#clusters','network','clusters'),('Methodology','index.html#methodology','shield','methodology')]),('INTELLIGENCE',[('Live analytics','index.html#analytics','activity','analytics'),('Takedown tracker','index.html#takedowns','warning','takedowns'),('Domain explorer','domains.html','box','domains'),('IOC explorer','feed-ioc.html','globe','feed-ioc')]),('RESOURCES',[('Downloads & mirrors','index.html#resources','down','resources')])]
+NAV=[('WORKSPACE',[('Overview','index.html#overview','grid','overview'),('Investigation reports','index.html#reports','file','reports'),('Evidence library','index.html#evidence','fingerprint','evidence'),('Operator clusters','index.html#clusters','network','clusters'),('Methodology','index.html#methodology','shield','methodology')]),('INTELLIGENCE',[('Live analytics','index.html#analytics','activity','analytics'),('Domain explorer','domains.html','box','domains'),('IOC explorer','feed-ioc.html','globe','feed-ioc')]),('RESOURCES',[('Downloads & mirrors','index.html#resources','down','resources')])]
 
 RELATED=[('NameSilo','namesilo-evidence','IANA #1479'),('NICENIC','nicenic-evidence','IANA #3765'),('Trustname','trustname-evidence','IANA #4318'),('ShortDot','shortdot-evidence','7 gTLD registry')]
 def sidebar(page):
@@ -119,7 +119,6 @@ def prepare(s, name):
  s.head.append(s.new_tag('link',rel='icon',type='image/svg+xml',href='assets/pd-mark.svg'))
  s.head.append(s.new_tag('meta',attrs={'name':'theme-color','content':'#111416'}))
  s.head.append(s.new_tag('link',rel='stylesheet',href='assets/theme.css'))
- if name=='index':s.head.append(s.new_tag('link',rel='stylesheet',href='assets/takedowns.css'))
  s.head.append(s.new_tag('script',src='assets/source-config.js'))
  data_script=s.new_tag('script',src='assets/data-bridge.js');s.head.append(data_script)
  for img in s.find_all('img'):
@@ -138,7 +137,6 @@ def shell(s, name, title, content, original_scripts):
  append_markup(main,footer());append_markup(s.body,dialogs())
  for script in original_scripts:s.body.append(script)
  s.body.append(s.new_tag('script',src='assets/app.js',defer=''))
- if name=='index':s.body.append(s.new_tag('script',src='assets/takedowns.js',defer=''))
  return s
 
 def build_index(s):
@@ -153,14 +151,13 @@ def build_index(s):
  append_markup(inner,f'<div class="pd-action-row"><a class="pd-btn primary" href="domains.html">Explore domain evidence {icon("arrow")}</a><button class="pd-btn" type="button" data-downloads-open>{icon("down")} Download intelligence</button></div>');inner.append(badges)
  intro=s.new_tag('div',attrs={'class':'pd-intro'});intro.append(hero)
  append_markup(intro,f'<aside class="pd-case-card"><div class="pd-case-label">{icon("shield")} Investigation scope</div><strong>Complete zone</strong><p>IANA #3765 · Zero sampling</p><a href="#methodology">Explore the methodology {icon("arrow")}</a></aside>')
- names=[('overview','Overview'),('evidence','Evidence library'),('clusters','Operator clusters'),('methodology','Methodology'),('analytics','Live analytics'),('takedowns','Takedown tracker'),('resources','Resources')]
+ names=[('overview','Overview'),('evidence','Evidence library'),('clusters','Operator clusters'),('methodology','Methodology'),('analytics','Live analytics'),('resources','Resources')]
  views={name:s.new_tag('section',id='view-'+name,attrs={'class':'pd-route','data-view':name,'aria-label':label}) for name,label in names}
- titles={'evidence':('The findings. In full.','Original evidence, classification and the documented research record.'),'clusters':('Trace the shared infrastructure.','Operator clusters grouped by favicon and server fingerprints.'),'methodology':('Follow every step.','The original collection pipeline, classification methods and limitations.'),'analytics':('Follow the data.','Registration activity, infrastructure and patterns from the continuously updated source.'),'takedowns':('Still online. Or taken down.','Daily probes of every NICENIC domain: what still serves, what was put on hold, and how long threats stay up.'),'resources':('Open research. Ready to use.','Original downloads, mirrors and the people behind the investigation.')}
+ titles={'evidence':('The findings. In full.','Original evidence, classification and the documented research record.'),'clusters':('Trace the shared infrastructure.','Operator clusters grouped by favicon and server fingerprints.'),'methodology':('Follow every step.','The original collection pipeline, classification methods and limitations.'),'analytics':('Follow the data.','Registration activity, infrastructure and patterns from the continuously updated source.'),'resources':('Open research. Ready to use.','Original downloads, mirrors and the people behind the investigation.')}
  for name,v in views.items():
   if name!='overview':
    v['hidden']='';title,desc=titles[name];append_markup(v,f'<div class="pd-route-title"><div class="pd-eyebrow">NICENIC / {name}</div><h1>{title}</h1><p>{desc}</p></div>')
  views['overview'].append(metrics)
- append_markup(views['takedowns'],'<div id="pd-takedowns" class="pd-takedowns" aria-live="polite"><div class="pd-td-empty">Loading liveness data…</div></div>')
  strip=s.new_tag('div',attrs={'class':'pd-live-strip'});append_markup(strip,'<div class="pd-live-strip-label"><span class="pd-dot"></span>LIVE DATA<br>FROM SOURCE</div>');strip.append(live);views['overview'].append(strip)
  original_wrap=s.body.find('div',class_='wrap',recursive=False);mode='overview';reports=s.new_tag('div',id='reports');views['overview'].append(reports)
  for e in list(original_wrap.contents):
@@ -230,7 +227,7 @@ def build():
   if p.is_file() and p.suffix!='.html' and p.name not in ['_headers','robots.txt','sitemap.xml']:
    dst=OUT/p.relative_to(UP);dst.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,dst)
  shutil.copy2(ROOT/'LICENSE',OUT/'LICENSE')
- for name in ['theme.css','app.js','data-bridge.js','takedowns.js','takedowns.css']:
+ for name in ['theme.css','app.js','data-bridge.js']:
   shutil.copy2(ROOT/'design'/name,OUT/'assets'/name)
  (OUT/'assets'/'pd-mark.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 44"><rect width="40" height="44" rx="8" fill="#111416"/><path d="m20 5 13 5v10c0 9-13 18-13 18S7 29 7 20V10Z" fill="none" stroke="#7de3cd" stroke-width="2"/><path d="m13 21 5 5 9-11" fill="none" stroke="#7de3cd" stroke-width="3"/></svg>')
  search=[];preservation={}

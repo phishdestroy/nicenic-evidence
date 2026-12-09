@@ -9,7 +9,7 @@ source_repo=config['source_repository'];branch=config['source_branch']
 local_mode=os.environ.get('GITHUB_REPOSITORY','').lower()==source_repo.lower() or '--local' in sys.argv
 def retain(path,data):
  if path.endswith('.html') and b'pd-workspace' in data:return False
- if path.startswith('assets/') and path.split('/')[-1] in ['theme.css','app.js','data-bridge.js','takedowns.js','takedowns.css','source-config.js','search-index.json','pd-mark.svg']:return False
+ if path.startswith('assets/') and path.split('/')[-1] in ['theme.css','app.js','data-bridge.js','source-config.js','search-index.json','pd-mark.svg']:return False
  dest=(T/'upstream/docs'/path) if path.endswith('.html') else (ROOT/'docs'/path);dest.parent.mkdir(parents=True,exist_ok=True)
  tmp=dest.with_suffix(dest.suffix+'.pending');tmp.write_bytes(data);tmp.replace(dest)
  return True
