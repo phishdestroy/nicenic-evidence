@@ -9333,7 +9333,7 @@
     {
       "date": "2013-12-07",
       "count": 2,
-      "revenue": 8.99,
+      "revenue": 17.98,
       "path": "data/new/2013/12/2013-12-07.txt"
     },
     {
@@ -11109,7 +11109,7 @@
     {
       "date": "2014-12-08",
       "count": 3,
-      "revenue": 8.99,
+      "revenue": 17.98,
       "path": "data/new/2014/12/2014-12-08.txt"
     },
     {
@@ -12879,7 +12879,7 @@
     {
       "date": "2015-12-07",
       "count": 2,
-      "revenue": 8.99,
+      "revenue": 18.98,
       "path": "data/new/2015/12/2015-12-07.txt"
     },
     {
@@ -14607,13 +14607,13 @@
     {
       "date": "2016-12-08",
       "count": 5,
-      "revenue": 17.98,
+      "revenue": 26.97,
       "path": "data/new/2016/12/2016-12-08.txt"
     },
     {
       "date": "2016-12-09",
       "count": 5,
-      "revenue": 45.95,
+      "revenue": 26.97,
       "path": "data/new/2016/12/2016-12-09.txt"
     },
     {
@@ -17231,6 +17231,12 @@
       "count": 4,
       "revenue": 26.97,
       "path": "data/new/2018/07/2018-07-31.txt"
+    },
+    {
+      "date": "2018-08-01",
+      "count": 1,
+      "revenue": 9.99,
+      "path": "data/new/2018/08/2018-08-01.txt"
     },
     {
       "date": "2018-08-02",
@@ -21579,7 +21585,7 @@
     {
       "date": "2020-12-07",
       "count": 4,
-      "revenue": 8.99,
+      "revenue": 17.98,
       "path": "data/new/2020/12/2020-12-07.txt"
     },
     {
@@ -21591,7 +21597,7 @@
     {
       "date": "2020-12-09",
       "count": 6,
-      "revenue": 53.94,
+      "revenue": 26.97,
       "path": "data/new/2020/12/2020-12-09.txt"
     },
     {
@@ -21599,6 +21605,12 @@
       "count": 2,
       "revenue": 8.99,
       "path": "data/new/2020/12/2020-12-10.txt"
+    },
+    {
+      "date": "2020-12-11",
+      "count": 2,
+      "revenue": 19.98,
+      "path": "data/new/2020/12/2020-12-11.txt"
     },
     {
       "date": "2020-12-12",
@@ -22634,8 +22646,8 @@
     },
     {
       "date": "2021-06-24",
-      "count": 5,
-      "revenue": 19.47,
+      "count": 6,
+      "revenue": 28.46,
       "path": "data/new/2021/06/2021-06-24.txt"
     },
     {
@@ -23595,13 +23607,13 @@
     {
       "date": "2021-12-08",
       "count": 3,
-      "revenue": 26.97,
+      "revenue": 8.99,
       "path": "data/new/2021/12/2021-12-08.txt"
     },
     {
       "date": "2021-12-09",
       "count": 10,
-      "revenue": 76.92,
+      "revenue": 57.94,
       "path": "data/new/2021/12/2021-12-09.txt"
     },
     {
@@ -25725,7 +25737,7 @@
     {
       "date": "2022-12-08",
       "count": 11,
-      "revenue": 45.95,
+      "revenue": 36.96,
       "path": "data/new/2022/12/2022-12-08.txt"
     },
     {
@@ -26783,6 +26795,12 @@
       "count": 5,
       "revenue": 56.95,
       "path": "data/new/2023/06/2023-06-02.txt"
+    },
+    {
+      "date": "2023-06-03",
+      "count": 1,
+      "revenue": 4.99,
+      "path": "data/new/2023/06/2023-06-03.txt"
     },
     {
       "date": "2023-06-04",
@@ -27903,19 +27921,19 @@
     {
       "date": "2023-12-07",
       "count": 18,
-      "revenue": 108.88,
+      "revenue": 126.86,
       "path": "data/new/2023/12/2023-12-07.txt"
     },
     {
       "date": "2023-12-08",
       "count": 14,
-      "revenue": 65.93,
+      "revenue": 74.92,
       "path": "data/new/2023/12/2023-12-08.txt"
     },
     {
       "date": "2023-12-09",
       "count": 45,
-      "revenue": 126.83,
+      "revenue": 98.86,
       "path": "data/new/2023/12/2023-12-09.txt"
     },
     {
@@ -29157,7 +29175,7 @@
     {
       "date": "2024-07-03",
       "count": 204,
-      "revenue": 41.95,
+      "revenue": 51.94,
       "path": "data/new/2024/07/2024-07-03.txt"
     },
     {
@@ -30099,19 +30117,19 @@
     {
       "date": "2024-12-07",
       "count": 164,
-      "revenue": 205.77,
+      "revenue": 324.65,
       "path": "data/new/2024/12/2024-12-07.txt"
     },
     {
       "date": "2024-12-08",
       "count": 202,
-      "revenue": 36.95,
+      "revenue": 26.97,
       "path": "data/new/2024/12/2024-12-08.txt"
     },
     {
       "date": "2024-12-09",
       "count": 318,
-      "revenue": 349.86,
+      "revenue": 159.92,
       "path": "data/new/2024/12/2024-12-09.txt"
     },
     {
@@ -31274,14 +31292,14 @@
     },
     {
       "date": "2025-06-21",
-      "count": 271,
-      "revenue": 158.83,
+      "count": 272,
+      "revenue": 167.82,
       "path": "data/new/2025/06/2025-06-21.txt"
     },
     {
       "date": "2025-06-22",
       "count": 294,
-      "revenue": 363.61,
+      "revenue": 354.62,
       "path": "data/new/2025/06/2025-06-22.txt"
     },
     {
@@ -31334,8 +31352,8 @@
     },
     {
       "date": "2025-07-01",
-      "count": 367,
-      "revenue": 202.79,
+      "count": 368,
+      "revenue": 211.78,
       "path": "data/new/2025/07/2025-07-01.txt"
     },
     {
@@ -31394,8 +31412,8 @@
     },
     {
       "date": "2025-07-11",
-      "count": 336,
-      "revenue": 98.37,
+      "count": 337,
+      "revenue": 103.36,
       "path": "data/new/2025/07/2025-07-11.txt"
     },
     {
@@ -31701,7 +31719,7 @@
     {
       "date": "2025-08-31",
       "count": 330,
-      "revenue": 106.89,
+      "revenue": 101.9,
       "path": "data/new/2025/08/2025-08-31.txt"
     },
     {
@@ -31737,7 +31755,7 @@
     {
       "date": "2025-09-06",
       "count": 332,
-      "revenue": 304.65,
+      "revenue": 299.66,
       "path": "data/new/2025/09/2025-09-06.txt"
     },
     {
@@ -31857,13 +31875,13 @@
     {
       "date": "2025-09-26",
       "count": 459,
-      "revenue": 325.63,
+      "revenue": 315.65,
       "path": "data/new/2025/09/2025-09-26.txt"
     },
     {
       "date": "2025-09-27",
       "count": 385,
-      "revenue": 145.83,
+      "revenue": 140.84,
       "path": "data/new/2025/09/2025-09-27.txt"
     },
     {
@@ -31875,7 +31893,7 @@
     {
       "date": "2025-09-29",
       "count": 723,
-      "revenue": 675.8,
+      "revenue": 635.82,
       "path": "data/new/2025/09/2025-09-29.txt"
     },
     {
@@ -32025,13 +32043,13 @@
     {
       "date": "2025-10-24",
       "count": 471,
-      "revenue": 3372.69,
+      "revenue": 3370.71,
       "path": "data/new/2025/10/2025-10-24.txt"
     },
     {
       "date": "2025-10-25",
       "count": 387,
-      "revenue": 2484.02,
+      "revenue": 2470.12,
       "path": "data/new/2025/10/2025-10-25.txt"
     },
     {
@@ -32043,19 +32061,19 @@
     {
       "date": "2025-10-27",
       "count": 639,
-      "revenue": 4689.97,
+      "revenue": 4601.14,
       "path": "data/new/2025/10/2025-10-27.txt"
     },
     {
       "date": "2025-10-28",
       "count": 495,
-      "revenue": 3714.17,
+      "revenue": 3599.4,
       "path": "data/new/2025/10/2025-10-28.txt"
     },
     {
       "date": "2025-10-29",
       "count": 610,
-      "revenue": 4732.01,
+      "revenue": 4617.35,
       "path": "data/new/2025/10/2025-10-29.txt"
     },
     {
@@ -32283,25 +32301,25 @@
     {
       "date": "2025-12-06",
       "count": 644,
-      "revenue": 4450.76,
+      "revenue": 4540.66,
       "path": "data/new/2025/12/2025-12-06.txt"
     },
     {
       "date": "2025-12-07",
       "count": 682,
-      "revenue": 3243.58,
+      "revenue": 5200.48,
       "path": "data/new/2025/12/2025-12-07.txt"
     },
     {
       "date": "2025-12-08",
       "count": 914,
-      "revenue": 4543.71,
+      "revenue": 4172.36,
       "path": "data/new/2025/12/2025-12-08.txt"
     },
     {
       "date": "2025-12-09",
       "count": 1091,
-      "revenue": 9080.62,
+      "revenue": 5151.92,
       "path": "data/new/2025/12/2025-12-09.txt"
     },
     {
@@ -33309,7 +33327,7 @@
     {
       "date": "2026-05-26",
       "count": 1085,
-      "revenue": 7518.81,
+      "revenue": 7509.82,
       "path": "data/new/2026/05/2026-05-26.txt"
     },
     {
@@ -33416,8 +33434,8 @@
     },
     {
       "date": "2026-06-13",
-      "count": 807,
-      "revenue": 3856.05,
+      "count": 808,
+      "revenue": 3865.04,
       "path": "data/new/2026/06/2026-06-13.txt"
     },
     {
@@ -33434,7 +33452,7 @@
     },
     {
       "date": "2026-06-16",
-      "count": 1459,
+      "count": 1460,
       "revenue": 8246.54,
       "path": "data/new/2026/06/2026-06-16.txt"
     },
@@ -33458,8 +33476,8 @@
     },
     {
       "date": "2026-06-20",
-      "count": 632,
-      "revenue": 3592.27,
+      "count": 633,
+      "revenue": 3601.26,
       "path": "data/new/2026/06/2026-06-20.txt"
     },
     {
@@ -33477,7 +33495,7 @@
     {
       "date": "2026-06-23",
       "count": 1056,
-      "revenue": 6215.52,
+      "revenue": 6225.51,
       "path": "data/new/2026/06/2026-06-23.txt"
     },
     {
@@ -33909,7 +33927,7 @@
     {
       "date": "2026-09-03",
       "count": 1233,
-      "revenue": 7769.78,
+      "revenue": 7778.77,
       "path": "data/new/2026/09/2026-09-03.txt"
     },
     {
@@ -33921,7 +33939,7 @@
     {
       "date": "2026-09-05",
       "count": 1144,
-      "revenue": 6899.14,
+      "revenue": 6890.15,
       "path": "data/new/2026/09/2026-09-05.txt"
     },
     {
@@ -33956,8 +33974,8 @@
     },
     {
       "date": "2026-09-11",
-      "count": 1204,
-      "revenue": 7880.53,
+      "count": 1205,
+      "revenue": 7881.52,
       "path": "data/new/2026/09/2026-09-11.txt"
     },
     {
@@ -34023,7 +34041,7 @@
     {
       "date": "2026-09-22",
       "count": 1484,
-      "revenue": 9002.48,
+      "revenue": 8993.49,
       "path": "data/new/2026/09/2026-09-22.txt"
     },
     {
@@ -34053,7 +34071,7 @@
     {
       "date": "2026-09-27",
       "count": 687,
-      "revenue": 5467.11,
+      "revenue": 5476.1,
       "path": "data/new/2026/09/2026-09-27.txt"
     },
     {
@@ -34071,13 +34089,13 @@
     {
       "date": "2026-09-30",
       "count": 1078,
-      "revenue": 7519.85,
+      "revenue": 7518.85,
       "path": "data/new/2026/09/2026-09-30.txt"
     },
     {
       "date": "2026-10-01",
       "count": 1134,
-      "revenue": 7769.82,
+      "revenue": 7796.79,
       "path": "data/new/2026/10/2026-10-01.txt"
     },
     {
@@ -34191,7 +34209,7 @@
     {
       "date": "2026-10-20",
       "count": 824,
-      "revenue": 6471.91,
+      "revenue": 6480.9,
       "path": "data/new/2026/10/2026-10-20.txt"
     },
     {
@@ -34275,7 +34293,7 @@
     {
       "date": "2026-11-03",
       "count": 838,
-      "revenue": 5934.7,
+      "revenue": 5924.22,
       "path": "data/new/2026/11/2026-11-03.txt"
     },
     {
@@ -34299,7 +34317,7 @@
     {
       "date": "2026-11-07",
       "count": 749,
-      "revenue": 5358.59,
+      "revenue": 5367.58,
       "path": "data/new/2026/11/2026-11-07.txt"
     },
     {
@@ -34323,7 +34341,7 @@
     {
       "date": "2026-11-11",
       "count": 1083,
-      "revenue": 7625.26,
+      "revenue": 7634.25,
       "path": "data/new/2026/11/2026-11-11.txt"
     },
     {
@@ -34335,7 +34353,7 @@
     {
       "date": "2026-11-13",
       "count": 897,
-      "revenue": 6582.2,
+      "revenue": 6573.21,
       "path": "data/new/2026/11/2026-11-13.txt"
     },
     {
@@ -34359,13 +34377,13 @@
     {
       "date": "2026-11-17",
       "count": 899,
-      "revenue": 5902.08,
+      "revenue": 5911.07,
       "path": "data/new/2026/11/2026-11-17.txt"
     },
     {
       "date": "2026-11-18",
       "count": 1002,
-      "revenue": 6960.64,
+      "revenue": 6940.64,
       "path": "data/new/2026/11/2026-11-18.txt"
     },
     {
@@ -34377,13 +34395,13 @@
     {
       "date": "2026-11-20",
       "count": 897,
-      "revenue": 6395.1,
+      "revenue": 5869.68,
       "path": "data/new/2026/11/2026-11-20.txt"
     },
     {
       "date": "2026-11-21",
       "count": 753,
-      "revenue": 4855.03,
+      "revenue": 4766.12,
       "path": "data/new/2026/11/2026-11-21.txt"
     },
     {
@@ -34401,31 +34419,31 @@
     {
       "date": "2026-11-24",
       "count": 918,
-      "revenue": 6440.9,
+      "revenue": 6445.89,
       "path": "data/new/2026/11/2026-11-24.txt"
     },
     {
       "date": "2026-11-25",
       "count": 1296,
-      "revenue": 8607.56,
+      "revenue": 8594.57,
       "path": "data/new/2026/11/2026-11-25.txt"
     },
     {
       "date": "2026-11-26",
       "count": 1095,
-      "revenue": 7432.1,
+      "revenue": 7386.15,
       "path": "data/new/2026/11/2026-11-26.txt"
     },
     {
       "date": "2026-11-27",
       "count": 1211,
-      "revenue": 7599.96,
+      "revenue": 7483.09,
       "path": "data/new/2026/11/2026-11-27.txt"
     },
     {
       "date": "2026-11-28",
       "count": 719,
-      "revenue": 4941.35,
+      "revenue": 4932.36,
       "path": "data/new/2026/11/2026-11-28.txt"
     },
     {
@@ -34472,20 +34490,26 @@
     },
     {
       "date": "2026-12-06",
-      "count": 539,
-      "revenue": 3961.63,
+      "count": 569,
+      "revenue": 4242.34,
       "path": "data/new/2026/12/2026-12-06.txt"
     },
     {
       "date": "2026-12-07",
-      "count": 28,
-      "revenue": 131.72,
+      "count": 911,
+      "revenue": 6861.92,
       "path": "data/new/2026/12/2026-12-07.txt"
+    },
+    {
+      "date": "2026-12-08",
+      "count": 2,
+      "revenue": 9.98,
+      "path": "data/new/2026/12/2026-12-08.txt"
     }
   ],
-  "total_new_all_time": 538982,
-  "total_domains": 397383,
-  "new_since_last_fetch": 934,
+  "total_new_all_time": 539900,
+  "total_domains": 397829,
+  "new_since_last_fetch": 1364,
   "fetch_log": [
     {
       "date": "2026-11-01",
@@ -34646,232 +34670,237 @@
       "date": "2026-12-08",
       "count": 1949,
       "path": "data/fetched/2026-12-08.txt"
+    },
+    {
+      "date": "2026-12-09",
+      "count": 1364,
+      "path": "data/fetched/2026-12-09.txt"
     }
   ],
-  "total_revenue_estimate": 2822446.85,
-  "avg_registration_days": 507,
+  "total_revenue_estimate": 2826030.61,
+  "avg_registration_days": 508,
   "ip_countries": {
-    "US": 6743,
-    "NL": 4107,
-    "DE": 2401,
-    "CN": 1122,
-    "RU": 946,
-    "TR": 739,
-    "HK": 721,
-    "CH": 563,
-    "SE": 545,
-    "RO": 485
+    "US": 6640,
+    "NL": 4136,
+    "DE": 2368,
+    "CN": 1133,
+    "RU": 910,
+    "TR": 727,
+    "HK": 719,
+    "CH": 570,
+    "SE": 553,
+    "RO": 482
   },
   "top_shared_ips": {
-    "188.114.97.3": 31572,
+    "188.114.97.3": 31546,
     "188.114.96.3": 31387,
-    "104.154.151.46": 692,
     "185.107.44.123": 630,
-    "104.21.32.1": 482,
-    "216.198.79.1": 458,
+    "104.154.151.46": 629,
+    "104.21.32.1": 533,
+    "216.198.79.1": 474,
+    "104.21.16.1": 465,
     "195.20.204.40": 429,
-    "104.21.16.1": 392,
-    "91.236.116.210": 339,
-    "31.7.56.194": 276,
+    "91.236.116.210": 344,
+    "31.7.56.194": 275,
     "193.187.110.202": 265,
     "81.180.92.199": 256,
-    "216.150.1.1": 240,
-    "94.183.208.86": 179,
-    "46.165.222.121": 173,
-    "23.227.38.65": 157,
-    "92.63.227.153": 148,
-    "159.195.37.180": 145,
-    "185.158.133.1": 142,
-    "142.251.127.84": 123
+    "216.150.1.1": 235,
+    "94.183.208.86": 212,
+    "46.165.222.121": 172,
+    "23.227.38.65": 158,
+    "159.195.37.180": 148,
+    "92.63.227.153": 146,
+    "185.158.133.1": 139,
+    "91.199.133.247": 112
   },
-  "deployed_count": 153366,
-  "no_ip_count": 244017,
-  "deployment_rate": 38.6,
+  "deployed_count": 153357,
+  "no_ip_count": 244472,
+  "deployment_rate": 38.5,
   "reg_periods": {
     "lt_1yr": 0,
-    "eq_1yr": 340551,
-    "yr_2": 39740,
-    "yr_3plus": 17092
+    "eq_1yr": 340327,
+    "yr_2": 40372,
+    "yr_3plus": 17130
   },
-  "pct_gt_1yr": 14.3,
+  "pct_gt_1yr": 14.5,
   "pct_gt_2yr": 4.3,
   "tld_stats": {
     "com": {
-      "count": 184347,
-      "avg_days": 586
+      "count": 184689,
+      "avg_days": 587
     },
     "icu": {
-      "count": 42165,
+      "count": 42189,
       "avg_days": 369
     },
     "vip": {
-      "count": 29056,
+      "count": 29000,
       "avg_days": 376
     },
     "xyz": {
-      "count": 18865,
-      "avg_days": 410
+      "count": 18862,
+      "avg_days": 411
     },
     "net": {
-      "count": 13774,
-      "avg_days": 706
+      "count": 13797,
+      "avg_days": 707
     },
     "sbs": {
-      "count": 13067,
+      "count": 13104,
       "avg_days": 381
     },
     "live": {
-      "count": 12876,
+      "count": 12888,
       "avg_days": 388
     },
     "info": {
-      "count": 11988,
-      "avg_days": 416
+      "count": 12020,
+      "avg_days": 418
     },
     "pro": {
-      "count": 9529,
-      "avg_days": 388
+      "count": 9567,
+      "avg_days": 389
     },
     "cfd": {
-      "count": 8930,
-      "avg_days": 397
+      "count": 8896,
+      "avg_days": 395
     },
     "app": {
-      "count": 4968,
-      "avg_days": 441
+      "count": 4940,
+      "avg_days": 442
     },
     "org": {
-      "count": 4560,
-      "avg_days": 1027
+      "count": 4564,
+      "avg_days": 1028
     },
     "online": {
-      "count": 3230,
-      "avg_days": 421
+      "count": 3257,
+      "avg_days": 420
     },
     "cyou": {
-      "count": 2990,
-      "avg_days": 399
+      "count": 2976,
+      "avg_days": 397
     },
     "cc": {
-      "count": 2525,
+      "count": 2526,
       "avg_days": 662
     },
     "site": {
-      "count": 2242,
+      "count": 2261,
       "avg_days": 409
     },
     "digital": {
       "count": 2127,
-      "avg_days": 394
+      "avg_days": 395
     },
     "fun": {
-      "count": 1733,
-      "avg_days": 402
+      "count": 1737,
+      "avg_days": 404
     },
     "biz": {
-      "count": 1451,
-      "avg_days": 1350
+      "count": 1422,
+      "avg_days": 1374
     },
     "finance": {
-      "count": 1391,
-      "avg_days": 413
+      "count": 1395,
+      "avg_days": 415
     }
   },
   "revenue_by_tld": {
     "com": {
-      "count": 184347,
+      "count": 184689,
       "price": 8.99,
-      "revenue": 1657279.53,
-      "pct": 58.7
+      "revenue": 1660354.11,
+      "pct": 58.8
     },
     "icu": {
-      "count": 42165,
+      "count": 42189,
       "price": 0.99,
-      "revenue": 41743.35,
+      "revenue": 41767.11,
       "pct": 1.5
     },
     "vip": {
-      "count": 29056,
+      "count": 29000,
       "price": 4.99,
-      "revenue": 144989.44,
+      "revenue": 144710.0,
       "pct": 5.1
     },
     "xyz": {
-      "count": 18865,
+      "count": 18862,
       "price": 1.49,
-      "revenue": 28108.85,
+      "revenue": 28104.38,
       "pct": 1.0
     },
     "net": {
-      "count": 13774,
+      "count": 13797,
       "price": 9.99,
-      "revenue": 137602.26,
+      "revenue": 137832.03,
       "pct": 4.9
     },
     "sbs": {
-      "count": 13067,
+      "count": 13104,
       "price": 4.99,
-      "revenue": 65204.33,
+      "revenue": 65388.96,
       "pct": 2.3
     },
     "live": {
-      "count": 12876,
+      "count": 12888,
       "price": 9.99,
-      "revenue": 128631.24,
+      "revenue": 128751.12,
       "pct": 4.6
     },
     "info": {
-      "count": 11988,
+      "count": 12020,
       "price": 3.99,
-      "revenue": 47832.12,
+      "revenue": 47959.8,
       "pct": 1.7
     },
     "pro": {
-      "count": 9529,
+      "count": 9567,
       "price": 7.99,
-      "revenue": 76136.71,
+      "revenue": 76440.33,
       "pct": 2.7
     },
     "cfd": {
-      "count": 8930,
+      "count": 8896,
       "price": 4.99,
-      "revenue": 44560.7,
+      "revenue": 44391.04,
       "pct": 1.6
     },
     "app": {
-      "count": 4968,
+      "count": 4940,
       "price": 14.0,
-      "revenue": 69552.0,
-      "pct": 2.5
+      "revenue": 69160.0,
+      "pct": 2.4
     },
     "org": {
-      "count": 4560,
+      "count": 4564,
       "price": 9.99,
-      "revenue": 45554.4,
+      "revenue": 45594.36,
       "pct": 1.6
     },
     "online": {
-      "count": 3230,
+      "count": 3257,
       "price": 4.99,
-      "revenue": 16117.7,
+      "revenue": 16252.43,
       "pct": 0.6
     },
     "cyou": {
-      "count": 2990,
+      "count": 2976,
       "price": 0.99,
-      "revenue": 2960.1,
+      "revenue": 2946.24,
       "pct": 0.1
     },
     "cc": {
-      "count": 2525,
+      "count": 2526,
       "price": 19.99,
-      "revenue": 50474.75,
+      "revenue": 50494.74,
       "pct": 1.8
     },
     "site": {
-      "count": 2242,
+      "count": 2261,
       "price": 4.99,
-      "revenue": 11187.58,
+      "revenue": 11282.39,
       "pct": 0.4
     },
     "digital": {
@@ -34881,31 +34910,31 @@
       "pct": 1.1
     },
     "fun": {
-      "count": 1733,
+      "count": 1737,
       "price": 4.99,
-      "revenue": 8647.67,
+      "revenue": 8667.63,
       "pct": 0.3
     },
     "biz": {
-      "count": 1451,
+      "count": 1422,
       "price": 9.99,
-      "revenue": 14495.49,
+      "revenue": 14205.78,
       "pct": 0.5
     },
     "finance": {
-      "count": 1391,
+      "count": 1395,
       "price": 24.99,
-      "revenue": 34761.09,
+      "revenue": 34861.05,
       "pct": 1.2
     }
   },
   "catch_age_buckets": {
     "same_day": 0,
-    "within_week": 4910,
-    "within_month": 21326,
-    "older": 371147
+    "within_week": 4863,
+    "within_month": 21548,
+    "older": 371418
   },
-  "avg_catch_age_days": 297,
+  "avg_catch_age_days": 298,
   "fresh_pct": 1.2,
   "burst_days": [
     {
@@ -34950,7 +34979,7 @@
     },
     {
       "date": "2026-09-22",
-      "count": 1484,
+      "count": 1483,
       "x_avg": 20.4
     },
     {
@@ -34960,8 +34989,8 @@
     }
   ],
   "top_registrant_emails": {
-    "info@stroykatalog.ru": 99,
-    "support@mostbet.com": 53,
+    "info@stroykatalog.ru": 89,
+    "support@mostbet.com": 52,
     "support@1win.social": 47,
     "support@stake.com": 45,
     "id@mostbet.com": 45,
@@ -34970,56 +34999,56 @@
     "legal@northernlightsltd.com": 42,
     "support@winshark.com": 41,
     "complaints@gaminglicences.com": 38,
+    "contact@boisetterroir-france.fr": 30,
     "support@coincraddle.com": 30,
     "skgood@xmpp.jp": 29,
     "support@crhelpdesk.com": 27,
-    "contact@boisetterroir-france.fr": 27,
-    "support@dragonia.com": 26,
-    "disputes@egis-adr.com": 25,
-    "support@goldbet.io": 25,
-    "support@lizaro.com": 24,
+    "disputes@egis-adr.com": 26,
+    "support@goldbet.io": 26,
+    "support@dinodrop.org": 24,
+    "support@dinodrop.io": 24,
     "info@wbahis.com": 24,
     "complaint@wbahis.com": 24
   },
   "top_registrant_phones": {
     "787-857-3500": 726,
     "+233357663": 462,
-    "0808-8020-133": 419,
+    "0808-8020-133": 424,
     "+44-808-8020-133": 332,
-    "09-74-75-13-13": 263,
-    "1800858858": 119,
+    "09-74-75-13-13": 266,
+    "1800858858": 122,
     "+718-15-9569": 89,
     "+49-162-664-6525": 75,
     "+44-7700-900123": 71,
-    "514-527-0140": 70
+    "514-527-0140": 69
   },
-  "serial_email_count": 115,
+  "serial_email_count": 117,
   "brand_heatmap": {
-    "official": 2554,
-    "login": 1882,
-    "claim": 1717,
-    "coinbase": 1698,
-    "wallet": 1690,
-    "secure": 1314,
-    "ledger": 1168,
-    "crypto": 1148,
-    "support": 1147,
-    "trust": 1133,
-    "swap": 1107,
+    "official": 2558,
+    "login": 1881,
+    "claim": 1718,
+    "coinbase": 1697,
+    "wallet": 1691,
+    "secure": 1323,
+    "ledger": 1170,
+    "support": 1150,
+    "crypto": 1149,
+    "trust": 1138,
+    "swap": 1115,
     "connect": 1085,
-    "update": 1054,
-    "token": 1026,
-    "kraken": 871,
-    "account": 759,
-    "vault": 568,
-    "verify": 563,
+    "update": 1056,
+    "token": 1025,
+    "kraken": 874,
+    "account": 766,
+    "vault": 570,
+    "verify": 569,
     "solana": 479,
-    "bridge": 395
+    "bridge": 397
   },
   "unranked_pct": 99.6,
-  "ranked_count": 1517,
-  "correlation_count": 23705,
+  "ranked_count": 1542,
+  "correlation_count": 23683,
   "correlation_pct": 6.0,
-  "last_updated": "2026-12-08",
-  "latest_reg": "2026-12-07"
+  "last_updated": "2026-12-09",
+  "latest_reg": "2026-12-08"
 }
