@@ -1,24 +1,24 @@
 {
   "date": "2026-12-09",
   "domains": 397383,
-  "scanned": 248244,
-  "coverage": 0.6247,
+  "scanned": 397383,
+  "coverage": 1.0,
   "states": {
-    "NXDOMAIN": 94017,
-    "LIVE": 73711,
-    "NO_DNS": 48266,
-    "HTTP_ERROR": 28159,
-    "EMPTY": 3710,
-    "SUSPENDED": 274,
-    "PARKED": 74,
-    "CF_WARNING": 33
+    "NXDOMAIN": 150162,
+    "LIVE": 118148,
+    "NO_DNS": 77232,
+    "HTTP_ERROR": 45306,
+    "EMPTY": 5884,
+    "SUSPENDED": 481,
+    "PARKED": 120,
+    "CF_WARNING": 50
   },
-  "new": 248244,
+  "new": 149139,
   "died": 0,
   "revived": 0,
   "changed": 0,
-  "unscanned": 149139,
+  "unscanned": 0,
   "pending_dead": 0,
-  "yield_seconds": 1885,
-  "shards": 5
+  "yield_seconds": 2450,
+  "shards": 8
 }
