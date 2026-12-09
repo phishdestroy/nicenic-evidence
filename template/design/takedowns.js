@@ -4,7 +4,7 @@
   if (!root) return;
   var nf = new Intl.NumberFormat('en-US');
   var COLORS = {live: '#f48b85', cf_warning: '#e8bd82', suspended: '#a5d981', parked: '#bba5ee', empty: '#7de3cd',
-    zone_hold: '#5fb89f', expired: '#5d6a71', gone: '#3c464c', no_dns: '#4a555b', unreachable: '#6f7c83'};
+    zone_hold: '#5fb89f', blocked: '#c79a6b', origin_down: '#8f79b8', server_error: '#7d6f66', expired: '#5d6a71', gone: '#3c464c', no_dns: '#4a555b', unreachable: '#6f7c83'};
   var SEV = {CRITICAL: '#f48b85', HIGH: '#e8bd82', MEDIUM: '#bba5ee', LOW: '#7de3cd', INFO: '#869198'};
 
   function el(tag, cls, text) {
@@ -67,7 +67,7 @@
       pct(t.critical_live, t.critical_total) + ' of ' + nf.format(t.critical_total) + ' classified CRITICAL', 'hot'));
     hero.appendChild(metric(nf.format(t.high_live), 'high-severity domains still online',
       pct(t.high_live, t.high_total) + ' of ' + nf.format(t.high_total) + ' classified HIGH', 'warm'));
-    hero.appendChild(metric(nf.format(t.live), 'domains answering today',
+    hero.appendChild(metric(nf.format(t.live), 'domains serving a page today',
       pct(t.live, d.domains) + ' of the whole NICENIC set'));
     hero.appendChild(metric(t.median_days_live + ' days', 'median age of live threats',
       'days since registration · live CRITICAL/HIGH registered since ' + fmtDate(d.durations_from)));
@@ -81,7 +81,7 @@
 
     // Where the domains ended up
     var fatePanel = panel('Where the domains are today',
-      'Every domain in the set, by what our probes saw. “Put on hold” means the domain is still registered but was pulled from its TLD zone (clientHold / serverHold).');
+      'Every domain in the set, by what our probes saw. “Still online” means a real page was served. “Put on hold” means the domain is still registered but was pulled from its TLD zone (clientHold / serverHold).');
     var fateWrap = el('div', 'pd-td-fate');
     var fateCanvas = canvas(fateWrap, 230);
     var legend = el('ul', 'pd-td-legend');

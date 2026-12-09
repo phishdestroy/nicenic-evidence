@@ -5,10 +5,13 @@
   "coverage": 1.0,
   "states": {
     "NXDOMAIN": 150162,
-    "LIVE": 118148,
     "NO_DNS": 77232,
+    "LIVE": 68809,
     "HTTP_ERROR": 45306,
+    "BLOCKED": 35382,
+    "ORIGIN_DOWN": 10794,
     "EMPTY": 5884,
+    "SERVER_ERROR": 3163,
     "SUSPENDED": 481,
     "PARKED": 120,
     "CF_WARNING": 50
