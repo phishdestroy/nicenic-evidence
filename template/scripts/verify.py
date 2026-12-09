@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT.parent/'docs';UP=ROOT/'upstream'/'docs'
 pages={p.name:BeautifulSoup(p.read_text(),'html.parser') for p in OUT.glob('*.html')}
 issues=[];fields=0;links=0;datasets={}
-routes={'overview','evidence','analytics','clusters','methodology','resources'}
+routes={'overview','evidence','analytics','takedowns','clusters','methodology','resources'}
 def words(s):
  copy=BeautifulSoup(str(s),'html.parser')
  for e in copy.find_all(['script','style']):e.decompose()
