@@ -23,3 +23,26 @@
 .pd-ls-now b{font-weight:600;color:var(--cy);font-size:9.5px;letter-spacing:.4px;text-transform:uppercase;margin-right:2px}
 .tag.pd-ls-dl{background:#c5223722;color:#f48b85;border-color:#c5223744;font-size:9px;padding:1px 5px;margin:1px 2px 1px 0}
 @media (max-width:700px){.pd-ls-links{margin-left:0}.pd-ls-dlbtn{margin-left:0}}
+.pd-la-stats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.pd-la-tile{flex:1;min-width:130px;border:1px solid var(--bdr);border-radius:8px;padding:13px;background:#ffffff02}
+.pd-la-tile>div:first-child{font-size:22px;font-weight:550;font-variant-numeric:tabular-nums;color:var(--tx)}
+.pd-la-tile>div:nth-child(2){font-size:11px;color:var(--tx2);margin-top:3px}
+.pd-la-tile small{display:block;font-size:10px;color:var(--tx3);margin-top:4px;line-height:1.4}
+.pd-la-tile.pd-la-online>div:first-child{color:#7de3cd}
+.pd-la-tile.pd-la-challenge>div:first-child{color:#e8bd82}
+.pd-la-tile.pd-la-gap{border-color:#c5223755}
+.pd-la-tile.pd-la-gap>div:first-child{color:#f48b85}
+.pd-la-bar{display:flex;height:10px;border-radius:5px;overflow:hidden;background:#ffffff08;margin-bottom:12px}
+.pd-la-bar span{display:block;height:100%}
+.pd-la-bar .pd-la-online{background:#7de3cd}.pd-la-bar .pd-la-challenge{background:#e8bd82}
+.pd-la-bar .pd-la-resolves{background:#a6afb5}.pd-la-bar .pd-la-down{background:#3a4247}
+.pd-la-links{display:flex;flex-wrap:wrap;gap:16px;font-size:11px;margin:0}
+.pd-la-links a{color:var(--cy);text-decoration:none}
+.pd-la-table{width:100%;border-collapse:collapse;font-size:11.5px;font-variant-numeric:tabular-nums}
+.pd-la-table th{text-align:left;font-weight:500;font-size:10px;letter-spacing:.4px;text-transform:uppercase;color:var(--tx3);padding:6px 8px;border-bottom:1px solid var(--bdr)}
+.pd-la-table td{padding:6px 8px;border-bottom:1px solid #ffffff08;color:var(--tx2);vertical-align:top}
+.pd-la-table td:first-child{color:var(--tx)}
+.pd-la-meter{display:inline-block;width:70px;height:5px;border-radius:3px;background:#ffffff0c;margin-right:8px;vertical-align:middle;overflow:hidden}
+.pd-la-meter i{display:block;height:100%;background:#7de3cd}
+.pd-la-dom{font-family:monospace;word-break:break-all}
+.pd-la-title{word-break:break-word}

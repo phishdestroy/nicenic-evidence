@@ -137,10 +137,82 @@ def shell(s, name, title, content, original_scripts):
  append_markup(main,footer());append_markup(s.body,dialogs())
  for script in original_scripts:s.body.append(script)
  s.body.append(s.new_tag('script',src='assets/app.js',defer=''))
+ if name=='index':s.head.append(s.new_tag('link',rel='stylesheet',href='assets/live-status.css'))
  if name=='domains':
   s.head.append(s.new_tag('link',rel='stylesheet',href='assets/live-status.css'))
   s.body.append(s.new_tag('script',src='assets/live-status.js',defer=''))
  return s
+
+LIVE_UP={'LIVE','BLOCKED'};LIVE_DOWN={'NO_DNS','NXDOMAIN'}
+def live_group(state):return 'online' if state=='LIVE' else 'challenge' if state=='BLOCKED' else 'down' if state in LIVE_DOWN else 'resolves'
+def liveness_block():
+ """Live analytics cards from the latest liveness scan (rebuilt after every scan commit)."""
+ import csv,html,datetime
+ docs=ROOT.parent/'docs';data=ROOT.parent/'data'/'liveness'
+ try:
+  st=json.loads((docs/'liveness-status.json').read_text(encoding='utf-8'))
+  zone=json.loads((data/'summary.json').read_text(encoding='utf-8'))
+  recs=json.loads((docs/'data.json').read_text(encoding='utf-8'))['domains']
+ except (OSError,ValueError,KeyError):return ''
+ catname=lambda c:c.replace('_',' ').capitalize().replace(' seo',' SEO')
+ e=lambda x:html.escape(str(x),quote=True);n=lambda x:f'{x:,}';pct=lambda a,b:f'{a/b*100:.1f}%' if b else '—'
+ F={f:i for i,f in enumerate(st['fields'])};S=st['d'];checked=st.get('checked','')
+ def day(x):
+  try:return datetime.date.fromisoformat(x[:10])
+  except (TypeError,ValueError):return None
+ info={r['domain'].lower():r for r in recs if r.get('domain')}
+ g={'online':0,'challenge':0,'resolves':0,'down':0};gap=0;cats={};ages={}
+ AGE=[('under 30 days',30),('30–90 days',90),('90 days – 1 year',365),('1–2 years',730),('over 2 years',10**6)]
+ ref=day(checked)
+ for dom,a in S.items():
+  grp=live_group(a[F['state']]);g[grp]+=1;up=grp in ('online','challenge')
+  if up and not a[F['destroylist']]:gap+=1
+  r=info.get(dom,{});c=r.get('category') or 'UNCLASSIFIED';t=cats.setdefault(c,[0,0]);t[0]+=1;t[1]+=up
+  reg=day(r.get('registered_at',''))
+  if reg and ref:
+   label=next(l for l,lim in AGE if (ref-reg).days<lim);t=ages.setdefault(label,[0,0]);t[0]+=1;t[1]+=up
+ total=sum(g.values())
+ if not total:return ''
+ tiles=[('online','Online',g['online'],'serves a page'),('challenge','Behind challenge',g['challenge'],'online, bot check in front'),('resolves','Resolves, no site',g['resolves'],'DNS answers, no live page'),('down','Not resolving',g['down'],'no DNS answer'),('gap','Online, not in destroylist',gap,'not yet in the public blocklist')]
+ online=g['online']+g['challenge']
+ stats=''.join(f'<div class="pd-la-tile pd-la-{k}"><div>{n(v)}</div><div>{e(l)}</div><small>{pct(v,online) + " of online" if k=="gap" else pct(v,total)} · {e(d)}</small></div>' for k,l,v,d in tiles)
+ bar=''.join(f'<span class="pd-la-{k}" style="width:{g[k]/total*100:.2f}%" title="{e(l)} {n(g[k])}"></span>' for k,l,_,_ in tiles[:4])
+ rows=lambda items:''.join(f'<tr><td>{e(l)}</td><td>{n(a)}</td><td>{n(u)}</td><td><span class="pd-la-meter"><i style="width:{u/a*100 if a else 0:.1f}%"></i></span>{pct(u,a)}</td></tr>' for l,(a,u) in items)
+ head='<thead><tr><th>{}</th><th>Domains</th><th>Online now</th><th>Share online</th></tr></thead>'
+ cat_rows=rows((catname(c),v) for c,v in sorted(cats.items(),key=lambda kv:-kv[1][1]))
+ age_rows=rows((l,ages[l]) for l,_ in AGE if l in ages)
+ days=[];newly=[]
+ files=sorted((data/'changes').glob('*.csv'))
+ for p in files:
+  up=down=cu=cd=0
+  with open(p,encoding='utf-8',newline='') as h:
+   for r in csv.DictReader(h):
+    a,b=r.get('from',''),r.get('to','');dom=(r.get('domain') or '').lower();cl=dom in S
+    if b in LIVE_UP and a not in LIVE_UP:
+     up+=1;cu+=cl
+     if cl and p==files[-1]:newly.append((dom,r.get('title') or ''))
+    elif a in LIVE_UP and b not in LIVE_UP:down+=1;cd+=cl
+  days.append((p.stem,up,down,cu,cd))
+ day_rows=''.join(f'<tr><td>{e(d)}</td><td>{n(u)}</td><td>{n(dn)}</td><td>+{n(cu)} / −{n(cd)}</td></tr>' for d,u,dn,cu,cd in reversed(days[-14:]))
+ newly.sort(key=lambda x:(-(info.get(x[0],{}).get('severity') or 0),not x[1],x[0]))
+ new_rows=''.join(f'<tr><td class="pd-la-dom">{e(d)}</td><td>{e(catname(info.get(d,{}).get("category") or ""))}</td><td class="pd-la-title">{e(t[:90])}</td></tr>' for d,t in newly[:15])
+ zst=zone.get('states',{});zt=zone.get('scanned') or sum(zst.values())
+ zone_up=sum(v for k,v in zst.items() if k in LIVE_UP)
+ raw='https://raw.githubusercontent.com/phishdestroy/nicenic-evidence/main/data/liveness/'
+ vantage=e(st.get('vantage','independent hosts'))
+ out=f'''<div class="wrap pd-wide pd-la" id="liveness-now"><div class="sec"><h2>Are they still online?</h2><div class="ln"></div></div>
+<p class="sec-sub">Every classified domain from this investigation ({n(total)}), rechecked twice a day from {vantage}. Last check {e(checked)}. Only what the server answered — no verdicts.</p>
+<div class="pd-la-stats">{stats}</div><div class="pd-la-bar" role="img" aria-label="Live status split">{bar}</div>
+<p class="pd-la-links"><a href="domains.html">Open in Domain explorer →</a><a href="{raw}live_content.txt" target="_blank" rel="noopener">⬇ Serving a page (whole zone)</a><a href="{raw}live_dns.txt" target="_blank" rel="noopener">⬇ Resolving (whole zone)</a></p></div>
+<div class="wrap pd-la" id="liveness-by-category"><div class="sec"><h2>Still online by category</h2><div class="ln"></div></div>
+<p class="sec-sub">Online = serves a page or sits behind a bot challenge.</p><table class="pd-la-table">{head.format('Category')}<tbody>{cat_rows}</tbody></table></div>
+<div class="wrap pd-la" id="liveness-by-age"><div class="sec"><h2>Still online by registration age</h2><div class="ln"></div></div>
+<p class="sec-sub">How long ago the domain was registered, against whether it still serves today. Old domains still online were never taken down.</p><table class="pd-la-table">{head.format('Registered')}<tbody>{age_rows}</tbody></table></div>
+<div class="wrap pd-la" id="liveness-changes"><div class="sec"><h2>Liveness changes by day</h2><div class="ln"></div></div>
+<p class="sec-sub">Whole NICENIC zone under watch: {n(zt)} domains, {n(zone_up)} online in the last scan. Dead verdicts are confirmed by a second check.</p><table class="pd-la-table"><thead><tr><th>Scan</th><th>Came online</th><th>Went offline</th><th>Classified ↑ / ↓</th></tr></thead><tbody>{day_rows}</tbody></table></div>'''
+ if new_rows:out+=f'''<div class="wrap pd-wide pd-la" id="liveness-newly-online"><div class="sec"><h2>Came online in the last scan</h2><div class="ln"></div></div>
+<p class="sec-sub">Classified domains that were not serving in the previous check ({n(len(newly))} in total, first 15 shown).</p><table class="pd-la-table"><thead><tr><th>Domain</th><th>Category</th><th>Page title</th></tr></thead><tbody>{new_rows}</tbody></table></div>'''
+ return out
 
 def build_index(s):
  scripts=[x.extract() for x in s.body.find_all('script')]
@@ -182,9 +254,11 @@ def build_index(s):
  if analytics:
   chart=analytics[0].extract();chart['class']=['wrap','pd-chart-panel'];chart.attrs.pop('style',None)
   grid=s.new_tag('div',attrs={'class':'pd-overview-grid'});grid.append(chart)
-  append_markup(grid,f'<aside class="pd-quick-panel"><h3>Your investigation workspace</h3><p>From signal to supporting evidence.</p><a class="pd-quick-link" href="domains.html">{icon("globe")}<span><strong>Domain explorer</strong><small>Search · categories · infrastructure</small></span>↗</a><a class="pd-quick-link" href="#clusters">{icon("network")}<span><strong>Operator clusters</strong><small>Favicon &amp; server fingerprints</small></span>↗</a><a class="pd-quick-link" href="#analytics">{icon("activity")}<span><strong>Live analytics</strong><small>Registrations · geography · growth</small></span>↗</a><div class="pd-quick-footer">{icon("check")} Public sources · Traceable records</div></aside>')
+  append_markup(grid,f'<aside class="pd-quick-panel"><h3>Your investigation workspace</h3><p>From signal to supporting evidence.</p><a class="pd-quick-link" href="domains.html">{icon("globe")}<span><strong>Domain explorer</strong><small>Search · categories · infrastructure</small></span>↗</a><a class="pd-quick-link" href="#clusters">{icon("network")}<span><strong>Operator clusters</strong><small>Favicon &amp; server fingerprints</small></span>↗</a><a class="pd-quick-link" href="#analytics">{icon("activity")}<span><strong>Live analytics</strong><small>Registrations · live status · growth</small></span>↗</a><div class="pd-quick-footer">{icon("check")} Public sources · Traceable records</div></aside>')
   reports.insert_before(grid)
   ag=s.new_tag('div',attrs={'class':'pd-analytics-grid'})
+  live_cards=liveness_block()
+  if live_cards:append_markup(ag,live_cards)
   for e in analytics[1:]:
    e.extract();h=e.find('h2')
    if h:e['id']=slug(h.get_text(' ',strip=True))
