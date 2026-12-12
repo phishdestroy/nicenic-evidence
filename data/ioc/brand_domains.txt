@@ -268,7 +268,6 @@ login	api-login8087.com
 login	app-acceso-loginweb.com
 login	app-accesologin.com
 login	app-accesosweb-login.com
-login	app-avisos-login.com
 login	app-clientes-login.com
 login	app-clientes-loginweb.com
 login	app-control-login.com
@@ -308,6 +307,7 @@ login	atlas-gaming-login.vip
 login	atlasbetlogin.vip
 login	atologin-manage.com
 login	au-intreactivebrokers-login.com
+login	au-intreactiviebrokers-login.com
 login	auth-login-ausgov.com
 login	auth-login-austragov.com
 login	auth-login-gate4.com
@@ -323,6 +323,7 @@ login	auth-login-service-gov-portal.net
 login	auth-login-service-govonline.com
 login	auth-login-service-onlinegov.com
 login	auth-login-serviceaustragov.com
+login	auth-login.live
 login	auth-login4486.com
 login	auth-loginportal.com
 login	auth-msftlogin.com
@@ -397,7 +398,6 @@ login	betragoldlogin.vip
 login	betrepublic-login.com
 login	bets10-directlogin.com
 login	bets10-erisimlogin.vip
-login	bets10-loginresmi11.com
 claim	1inchclaim.live
 claim	1inchclaim.network
 claim	2025membershipclaim-costco.com
@@ -940,6 +940,7 @@ wallet	bitegtwallet.ink
 wallet	bitfinexwallet.icu
 wallet	bitflyer-wallet.com
 wallet	bitflyerwallet.com
+wallet	bitfrostdesktopwallet.com
 wallet	bitfrostwallet.app
 wallet	bitgetwallet.lat
 wallet	bitgetwallets.app
@@ -997,7 +998,6 @@ wallet	cakewalletdesktopapp.com
 wallet	cakewalletdesktops.live
 wallet	cakewalletlabs.com
 wallet	cakewalletnews.press
-wallet	cakewalletsdesktop.live
 secure	0nlinesecure.info
 secure	19023-secure.com
 secure	1secure-chase.com
@@ -1014,6 +1014,7 @@ secure	9secure-rbc.com
 secure	9secure-royalbank.com
 secure	abemesecure.com
 secure	acbassistsecure.com
+secure	acc-secureconnection.com
 secure	accesd-secureaccess.com
 secure	accesdsecure-client198729.support
 secure	accesdsecure-web.com
@@ -1037,6 +1038,7 @@ secure	adguardsecure.org
 secure	admin-secure.info
 secure	adobsecuredfilesharedviareader.online
 secure	aibsecure.com
+secure	airwallexonlinesecure.com
 secure	airwallexsecureau.com
 secure	airwallexsecurechat.com
 secure	airwallexsecurehelp.com
@@ -1119,6 +1121,7 @@ secure	cache-secure.com
 secure	cachesecure.com
 secure	camrdennational-secure.info
 secure	canimpbcasecurepage.info
+secure	caterallensecure.com
 secure	cb-secure-recover.com
 secure	cb-secure-security.com
 secure	cdicsecure-prevention.com
@@ -1195,9 +1198,6 @@ secure	de-secure.app
 secure	de-securego.app
 secure	decentralized-secure-bank.com
 secure	desjardins-securelogin.com
-secure	desjardins-secureweb.com
-secure	desjardinssecure.com
-secure	docs-secures-docuslgn.site
 ledger	01-ledger.com
 ledger	0182778-ledger.com
 ledger	02-ledger.com
@@ -1213,8 +1213,8 @@ ledger	105996-ledger.com
 ledger	11-ledger.com
 ledger	1124ledger.com
 ledger	12-ledger.com
-ledger	1231284-ledger.com
 ledger	126102-ledger.com
+ledger	1294912-ledger.com
 ledger	13-ledger.com
 ledger	14-ledger.com
 ledger	144223ledger.com
@@ -1266,10 +1266,10 @@ ledger	389092ledger.com
 ledger	3924912-ledger.com
 ledger	423291-ledger.com
 ledger	435221-ledger.com
-ledger	435221ledger.com
 ledger	4359328-ledger.com
 ledger	4498925-ledger.com
 ledger	482594-ledger.com
+ledger	4827193-ledger.com
 ledger	484419-ledger.com
 ledger	4913941-ledger.com
 ledger	4932949-ledger.com
@@ -1319,6 +1319,7 @@ ledger	885432ledger.com
 ledger	8903-ledger.live
 ledger	904103ledger.com
 ledger	907432-ledger.com
+ledger	9234923-ledger.com
 ledger	92832-ledger.com
 ledger	931602-ledger.com
 ledger	959122-ledger.com
@@ -1397,7 +1398,6 @@ ledger	bip39-ledger.app
 ledger	blog-ledger.com
 ledger	blog-ledgersecurity.com
 ledger	blog-viewledger.com
-ledger	boisledgerco.pro
 support	029250-support.com
 support	0myidsupportdesk.live
 support	0nlinesupport.info
@@ -1526,6 +1526,7 @@ support	bmologin-support.com
 support	bmosupportdesk.com
 support	bmosupporthelp.com
 support	bnc-support.com
+support	bnc-support2fa.com
 support	bnssupport.info
 support	bnz-support.com
 support	bnzbankinglivesupport.com
@@ -1597,7 +1598,6 @@ support	cibc-support2fa.com
 support	cibc-support3fa.com
 support	cibcclientsupport.info
 support	cibconline-support.com
-support	cibcsupportalert.com
 crypto	002271-crypto.com
 crypto	023471crypto.com
 crypto	033431-crypto.com
@@ -1989,6 +1989,7 @@ trust	finltrust.digital
 trust	firelight-trusted.live
 trust	firstadvisorytrust.com
 trust	firsttrustrxshops.com
+trust	fisttrust.xyz
 trust	fix-trustwallet.com
 trust	fmtrust.icu
 trust	frandsenbktrust.icu
@@ -1997,7 +1998,6 @@ trust	frandsentrust.icu
 trust	fundtrusty.com
 trust	galabet-trusted.com
 trust	gameofbet-2026trust.vip
-trust	gameofbet-trust2026.icu
 swap	0x0-token-swap.com
 swap	0xswaps.xyz
 swap	11amaswap.icu
@@ -2204,6 +2204,7 @@ connect	19928292pcstestconnect2919.com
 connect	2fascotia-connect.com
 connect	53-connect.com
 connect	872313-disconnect.com
+connect	acc-secureconnection.com
 connect	accessehub-connects.info
 connect	activatenabconnect.com
 connect	activationnabconnect.com
@@ -2231,6 +2232,7 @@ connect	appconfig-connectuser.info
 connect	appconnect-update.com
 connect	apple-disconnect.com
 connect	applicantsconnect.com
+connect	appsuiteconnect.digital
 connect	artmse-connection.com
 connect	associatedconnectonline.icu
 connect	astar-network-connecting-you-to-web3.com
@@ -2396,8 +2398,6 @@ connect	connect-metamask.app
 connect	connect-mmcard.network
 connect	connect-mylncome.digital
 connect	connect-mystatement.digital
-connect	connect-node5962.com
-connect	connect-now.digital
 update	0nlineupdate.info
 update	1337update.com
 update	1822tanupdate.info
@@ -2606,7 +2606,6 @@ token	4stocktoken.com
 token	4tokenbnb.com
 token	666memetoken.com
 token	7boxtoken.com
-token	account-signintoken2756124.com
 token	actualizacion-token-corporativo.com
 token	actualizacion-token-empresarial.com
 token	actualizacion-token-identidad.com
@@ -2751,6 +2750,7 @@ token	collectibles-token.com
 token	compensation-laptoptoken.com
 token	confidentailtoken.com
 token	confidentaltoken.com
+token	confidentiatoken.com
 token	confidentiltoken.com
 token	confirmcbtoken.com
 token	corgitoken.info
@@ -3047,6 +3047,7 @@ account	account-icann.com
 account	account-inbox.com
 account	account-info-updates.com
 account	account-interactivebrokers.com
+account	account-jagex-runescape.com
 account	account-kalshi.com
 account	account-ledger.app
 account	account-lock-crypto.com
@@ -3087,7 +3088,6 @@ account	account-security-acct.com
 account	account-security-binance.com
 account	account-security-vk.com
 account	account-sendgrid.com
-account	account-signintoken2756124.com
 account	account-sofi.com
 account	account-ssokey.app
 account	account-status.info
@@ -3404,6 +3404,7 @@ verify	accessverify.pro
 verify	accessverify.site
 verify	account-verify-etsy.com
 verify	accountverify-x.com
+verify	accountverify.info
 verify	accountverifyvzw.com
 verify	accverify75-booking.com
 verify	accverifyaifdic.digital
@@ -3426,6 +3427,7 @@ verify	apo-verify.info
 verify	app-discverify.pro
 verify	app-verify.org
 verify	apple-verify-icloud.com
+verify	arbuthnotlathamverify.com
 verify	at-verify.com
 verify	auth-verify.live
 verify	bahiscasino-2026verify.com
@@ -3596,8 +3598,6 @@ verify	nabverifycomputer.com
 verify	nabverifydesk.com
 verify	national-verify.com
 verify	net-verify.com
-verify	new-server-verify.com
-verify	newresetsverify.com
 solana	1coinofsolana.com
 solana	1dreamsolana.com
 solana	2025-breakpoint-solana.com

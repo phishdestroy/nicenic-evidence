@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "keywords": {
     "official": [
       "0123movie-official.cyou",
@@ -274,7 +274,6 @@
       "app-acceso-loginweb.com",
       "app-accesologin.com",
       "app-accesosweb-login.com",
-      "app-avisos-login.com",
       "app-clientes-login.com",
       "app-clientes-loginweb.com",
       "app-control-login.com",
@@ -314,6 +313,7 @@
       "atlasbetlogin.vip",
       "atologin-manage.com",
       "au-intreactivebrokers-login.com",
+      "au-intreactiviebrokers-login.com",
       "auth-login-ausgov.com",
       "auth-login-austragov.com",
       "auth-login-gate4.com",
@@ -329,6 +329,7 @@
       "auth-login-service-govonline.com",
       "auth-login-service-onlinegov.com",
       "auth-login-serviceaustragov.com",
+      "auth-login.live",
       "auth-login4486.com",
       "auth-loginportal.com",
       "auth-msftlogin.com",
@@ -402,8 +403,7 @@
       "betragoldlogin.vip",
       "betrepublic-login.com",
       "bets10-directlogin.com",
-      "bets10-erisimlogin.vip",
-      "bets10-loginresmi11.com"
+      "bets10-erisimlogin.vip"
     ],
     "claim": [
       "1inchclaim.live",
@@ -952,6 +952,7 @@
       "bitfinexwallet.icu",
       "bitflyer-wallet.com",
       "bitflyerwallet.com",
+      "bitfrostdesktopwallet.com",
       "bitfrostwallet.app",
       "bitgetwallet.lat",
       "bitgetwallets.app",
@@ -1008,8 +1009,7 @@
       "cakewalletdesktopapp.com",
       "cakewalletdesktops.live",
       "cakewalletlabs.com",
-      "cakewalletnews.press",
-      "cakewalletsdesktop.live"
+      "cakewalletnews.press"
     ],
     "secure": [
       "0nlinesecure.info",
@@ -1028,6 +1028,7 @@
       "9secure-royalbank.com",
       "abemesecure.com",
       "acbassistsecure.com",
+      "acc-secureconnection.com",
       "accesd-secureaccess.com",
       "accesdsecure-client198729.support",
       "accesdsecure-web.com",
@@ -1051,6 +1052,7 @@
       "admin-secure.info",
       "adobsecuredfilesharedviareader.online",
       "aibsecure.com",
+      "airwallexonlinesecure.com",
       "airwallexsecureau.com",
       "airwallexsecurechat.com",
       "airwallexsecurehelp.com",
@@ -1133,6 +1135,7 @@
       "cachesecure.com",
       "camrdennational-secure.info",
       "canimpbcasecurepage.info",
+      "caterallensecure.com",
       "cb-secure-recover.com",
       "cb-secure-security.com",
       "cdicsecure-prevention.com",
@@ -1208,10 +1211,7 @@
       "de-secure.app",
       "de-securego.app",
       "decentralized-secure-bank.com",
-      "desjardins-securelogin.com",
-      "desjardins-secureweb.com",
-      "desjardinssecure.com",
-      "docs-secures-docuslgn.site"
+      "desjardins-securelogin.com"
     ],
     "ledger": [
       "01-ledger.com",
@@ -1229,8 +1229,8 @@
       "11-ledger.com",
       "1124ledger.com",
       "12-ledger.com",
-      "1231284-ledger.com",
       "126102-ledger.com",
+      "1294912-ledger.com",
       "13-ledger.com",
       "14-ledger.com",
       "144223ledger.com",
@@ -1282,10 +1282,10 @@
       "3924912-ledger.com",
       "423291-ledger.com",
       "435221-ledger.com",
-      "435221ledger.com",
       "4359328-ledger.com",
       "4498925-ledger.com",
       "482594-ledger.com",
+      "4827193-ledger.com",
       "484419-ledger.com",
       "4913941-ledger.com",
       "4932949-ledger.com",
@@ -1335,6 +1335,7 @@
       "8903-ledger.live",
       "904103ledger.com",
       "907432-ledger.com",
+      "9234923-ledger.com",
       "92832-ledger.com",
       "931602-ledger.com",
       "959122-ledger.com",
@@ -1412,8 +1413,7 @@
       "bip39-ledger.app",
       "blog-ledger.com",
       "blog-ledgersecurity.com",
-      "blog-viewledger.com",
-      "boisledgerco.pro"
+      "blog-viewledger.com"
     ],
     "support": [
       "029250-support.com",
@@ -1544,6 +1544,7 @@
       "bmosupportdesk.com",
       "bmosupporthelp.com",
       "bnc-support.com",
+      "bnc-support2fa.com",
       "bnssupport.info",
       "bnz-support.com",
       "bnzbankinglivesupport.com",
@@ -1614,8 +1615,7 @@
       "cibc-support2fa.com",
       "cibc-support3fa.com",
       "cibcclientsupport.info",
-      "cibconline-support.com",
-      "cibcsupportalert.com"
+      "cibconline-support.com"
     ],
     "crypto": [
       "002271-crypto.com",
@@ -2011,6 +2011,7 @@
       "firelight-trusted.live",
       "firstadvisorytrust.com",
       "firsttrustrxshops.com",
+      "fisttrust.xyz",
       "fix-trustwallet.com",
       "fmtrust.icu",
       "frandsenbktrust.icu",
@@ -2018,8 +2019,7 @@
       "frandsentrust.icu",
       "fundtrusty.com",
       "galabet-trusted.com",
-      "gameofbet-2026trust.vip",
-      "gameofbet-trust2026.icu"
+      "gameofbet-2026trust.vip"
     ],
     "swap": [
       "0x0-token-swap.com",
@@ -2230,6 +2230,7 @@
       "2fascotia-connect.com",
       "53-connect.com",
       "872313-disconnect.com",
+      "acc-secureconnection.com",
       "accessehub-connects.info",
       "activatenabconnect.com",
       "activationnabconnect.com",
@@ -2257,6 +2258,7 @@
       "appconnect-update.com",
       "apple-disconnect.com",
       "applicantsconnect.com",
+      "appsuiteconnect.digital",
       "artmse-connection.com",
       "associatedconnectonline.icu",
       "astar-network-connecting-you-to-web3.com",
@@ -2421,9 +2423,7 @@
       "connect-metamask.app",
       "connect-mmcard.network",
       "connect-mylncome.digital",
-      "connect-mystatement.digital",
-      "connect-node5962.com",
-      "connect-now.digital"
+      "connect-mystatement.digital"
     ],
     "update": [
       "0nlineupdate.info",
@@ -2636,7 +2636,6 @@
       "4tokenbnb.com",
       "666memetoken.com",
       "7boxtoken.com",
-      "account-signintoken2756124.com",
       "actualizacion-token-corporativo.com",
       "actualizacion-token-empresarial.com",
       "actualizacion-token-identidad.com",
@@ -2781,6 +2780,7 @@
       "compensation-laptoptoken.com",
       "confidentailtoken.com",
       "confidentaltoken.com",
+      "confidentiatoken.com",
       "confidentiltoken.com",
       "confirmcbtoken.com",
       "corgitoken.info",
@@ -3081,6 +3081,7 @@
       "account-inbox.com",
       "account-info-updates.com",
       "account-interactivebrokers.com",
+      "account-jagex-runescape.com",
       "account-kalshi.com",
       "account-ledger.app",
       "account-lock-crypto.com",
@@ -3121,7 +3122,6 @@
       "account-security-binance.com",
       "account-security-vk.com",
       "account-sendgrid.com",
-      "account-signintoken2756124.com",
       "account-sofi.com",
       "account-ssokey.app",
       "account-status.info",
@@ -3442,6 +3442,7 @@
       "accessverify.site",
       "account-verify-etsy.com",
       "accountverify-x.com",
+      "accountverify.info",
       "accountverifyvzw.com",
       "accverify75-booking.com",
       "accverifyaifdic.digital",
@@ -3464,6 +3465,7 @@
       "app-discverify.pro",
       "app-verify.org",
       "apple-verify-icloud.com",
+      "arbuthnotlathamverify.com",
       "at-verify.com",
       "auth-verify.live",
       "bahiscasino-2026verify.com",
@@ -3633,9 +3635,7 @@
       "nabverifycomputer.com",
       "nabverifydesk.com",
       "national-verify.com",
-      "net-verify.com",
-      "new-server-verify.com",
-      "newresetsverify.com"
+      "net-verify.com"
     ],
     "solana": [
       "1coinofsolana.com",
