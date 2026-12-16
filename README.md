@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/phishdestroy/nicenic-evidence/main/docs/assets/banner.gif" width="100%"/>
+<img src="https://raw.githubusercontent.com/phishdestroy/nicenic-evidence/main/docs/assets/banner.gif" width="100%" alt="NiceNIC registrar zone scan investigation banner — PhishDestroy"/>
 </div>
 
 <div align="center">
@@ -18,7 +18,7 @@
 
 <br/>
 
-# NICENIC Zone Scan — Complete Registrar Investigation
+# NiceNIC Zone Scan — Complete Registrar Investigation
 
 **Phase I · NICENIC INTERNATIONAL GROUP CO., LIMITED · IANA #3765**
 
@@ -139,7 +139,7 @@ RO  █░░░░░░░░░░░░░░░░░        512 (2.3%)
 <!-- LIVE_STATS:END -->
 
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 <p align="center"><sub><b>NICENIC / INVESTIGATION INDEX</b></sub></p>
 
@@ -181,9 +181,9 @@ RO  █░░░░░░░░░░░░░░░░░        512 (2.3%)
 
 NICENIC INTERNATIONAL GROUP CO., LIMITED (IANA registrar #3765) is a Chinese domain registrar with a long-documented track record of slow abuse response, permissive registration policies, and infrastructure that is systematically exploited by phishing operators, carding shops, crypto drainers, illegal gambling networks, and malware distributors.
 
-While NICENIC holds significantly more domains than the average registrar under investigation, the scale is itself the signal: fast, cheap, anonymous registration at volume is the product. The registrar's zone composition reflects a portfolio optimised for abuse enablement rather than legitimate hosting.
+While NiceNIC holds significantly more domains than the average registrar under investigation, the scale is itself the signal: fast, cheap, anonymous registration at volume is the product. The registrar's zone composition reflects a portfolio optimized for abuse enablement rather than legitimate hosting.
 
-This investigation enumerates every domain in NICENIC's zone, classifies content using AI-assisted analysis and threat-intelligence cross-referencing, and publishes structured evidence for enforcement, blocklist, and SIEM use.
+This investigation enumerates every domain in NiceNIC's zone, classifies content using AI-assisted analysis and threat-intelligence cross-referencing, and publishes structured evidence for enforcement, blocklist, and SIEM use.
 
 **Pipeline:**
 
@@ -220,7 +220,7 @@ This investigation enumerates every domain in NICENIC's zone, classifies content
 └─────────────────┘
 ```
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -240,7 +240,7 @@ This investigation enumerates every domain in NICENIC's zone, classifies content
 | **Supported TLDs** | Generic TLDs (gTLD) — `.com`, `.net`, `.org`, `.xyz`, `.top`, `.shop`, `.app`, `.academy`, and 100+ more |
 | **ICANN accreditation** | Active |
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -251,11 +251,11 @@ This investigation enumerates every domain in NICENIC's zone, classifies content
 
 ## Scope
 
-This investigation covers the **complete zone** of all domains registered under NICENIC (IANA #3765) as enumerated from public zone data in June 2026. Every domain — alive or dead — is included.
+This investigation covers the **complete zone** of all domains registered under NiceNIC (IANA #3765) as enumerated from public zone data in June 2026. Every domain — alive or dead — is included.
 
-> **Note:** Screenshots and deep-render data were collected only for HIGH and MEDIUM severity domains (estimated 10–25% of zone) to constrain storage and runtime. Dead domains are enumerated and classified but not rendered.
+> **Note:** Screenshots and deep-render data were collected only for HIGH and MEDIUM severity domains (estimated 10–25% of the zone) to constrain storage and runtime. Dead domains are enumerated and classified but not rendered.
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -297,7 +297,7 @@ This investigation covers the **complete zone** of all domains registered under 
 - **Batch size:** 20 domains per Groq call
 - **Categories:** `PHISHING_FINANCE`, `PHISHING_BRAND`, `CARDING`, `CRYPTO_DRAINER`, `CRYPTO_EXCHANGE`, `GAMBLING`, `ADULT`, `MALWARE`, `SPAM_PHARMA`, `SPAM_SEO`, `PARKING`, `DEAD`, `LEGITIMATE`, `UNKNOWN`
 - **Severity map:** CRITICAL (4) — phishing/carding/malware; HIGH (3) — crypto/gambling; MEDIUM (2) — adult/spam-seo; LOW (1) — unknown; INFO (0) — parking/dead/legitimate
-- **Pre-filter:** Rule-based keyword matching assigns naive category before Groq; Groq refines uncertain cases
+- **Pre-filter:** Rule-based keyword matching assigns a preliminary category before Groq; Groq refines uncertain cases
 
 </details>
 
@@ -310,7 +310,7 @@ This investigation covers the **complete zone** of all domains registered under 
 
 </details>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -333,10 +333,10 @@ This investigation covers the **complete zone** of all domains registered under 
 | Scored malicious (CRITICAL+HIGH+MEDIUM) | 18,927 (50.0% of HTTP-alive) |
 | Malicious incl. threat-feed confirmed | **82,575** (44.0% of 187,697 alive) |
 | Behind Cloudflare | 63,190 (83% of 76,117 fingerprinted hosts) |
-| Screenshots captured | 37,844 alive domains — not published in repo (size) |
+| Screenshots captured | 37,844 alive domains (not published in the repository due to size) |
 | Operator clusters identified | **2,939** |
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -359,7 +359,7 @@ Notable clusters:
 
 Full cluster data: [`data/clusters.json`](data/clusters.json) — includes favicon hash, server fingerprint, domain list, and category distribution per cluster.
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -383,7 +383,7 @@ Full cluster data: [`data/clusters.json`](data/clusters.json) — includes favic
 | `pkg/raw_data/high_severity.csv.gz` | — | Compressed CRITICAL+HIGH subset |
 | `SHA256SUMS.txt` | — | SHA-256 checksums of all published data files |
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -403,7 +403,7 @@ https://raw.githubusercontent.com/phishdestroy/nicenic-evidence/main/ioc/domains
 https://raw.githubusercontent.com/phishdestroy/nicenic-evidence/main/ioc/indicators.csv
 ```
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -414,7 +414,7 @@ https://raw.githubusercontent.com/phishdestroy/nicenic-evidence/main/ioc/indicat
 
 ## Enforcement Posture
 
-NICENIC operates under Chinese jurisdiction. Effective enforcement requires multi-channel pressure:
+NiceNIC operates under Chinese jurisdiction. Effective enforcement requires multi-channel pressure:
 
 | Channel | Action |
 |---|---|
@@ -425,13 +425,13 @@ NICENIC operates under Chinese jurisdiction. Effective enforcement requires mult
 | **Spamhaus DBL** | Bulk submission of HIGH domains |
 | **URLhaus / ThreatFox** | Automated daily IOC feed |
 | **Downstream hosters** | Cloudflare, Fastly, AWS — abuse reports to hosting providers (not just registrar) |
-| **Brand owners** | Microsoft, PayPal, Amazon, Metamask — direct UDRP and legal action |
+| **Brand owners** | Microsoft, PayPal, Amazon, MetaMask — direct UDRP and legal action |
 
 ICANN's [RAA §3.18.1](https://www.icann.org/resources/pages/approved-with-specs-2013-09-17-en#3.18.1) requires reasonable and prompt steps to investigate and respond appropriately to abuse reports. The **24-hour review requirement** in [§3.18.2](https://www.icann.org/resources/pages/approved-with-specs-2013-09-17-en#3.18.2) applies to well-founded reports of illegal activity from the specified authorities, submitted through the registrar's dedicated contact.
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -440,7 +440,7 @@ ICANN's [RAA §3.18.1](https://www.icann.org/resources/pages/approved-with-specs
 
 ## ⚖️ Legal Notice & Responsible Disclosure
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 All data in this repository was collected exclusively from **publicly accessible sources**:
 
@@ -465,7 +465,7 @@ This research documents objectively verifiable facts: domain registration patter
 
 NICENIC INTERNATIONAL GROUP CO., LIMITED is an ICANN-accredited registrar operating under contractual obligations to the global internet community. Registrars that facilitate industrial-scale phishing infrastructure have no legitimate reputational interest in suppressing evidence of that facilitation. Publication of factual evidence of contractual non-compliance is not defamation — it is the function ICANN's transparency requirements were built to serve.
 
-If NICENIC disputes any finding: submit documented evidence via [phishdestroy.io](https://phishdestroy.io). Findings supported by evidence will be corrected in a timestamped update.
+If NiceNIC disputes any finding: submit documented evidence via [phishdestroy.io](https://phishdestroy.io). Findings shown by evidence to be wrong will be corrected in a timestamped update.
 
 </details>
 
@@ -514,7 +514,7 @@ nicenic-evidence/
 └── README.md                   # This file
 ```
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -530,7 +530,7 @@ This investigation is part of a series documenting ICANN-accredited registrars t
 | # | Registrar | IANA | Zone | Confirmed Malicious | Russian Connection | Investigation |
 |--|--|--|--|--|--|--|
 | 1 | **NICENIC INTERNATIONAL GROUP** *(this)* | #3765 | 403,909 | **82,575 (44.0% of alive)** | 🇷🇺 #2 hosting country (8.5%, June 2026 scan) | [nicenic-evidence](https://github.com/phishdestroy/nicenic-evidence) · [Live Report](https://phishdestroy.github.io/nicenic-evidence/) |
-| 2 | **Trustname.com / Fewmoretaps ÖÜ** | #4318 | 18,719 | **3,292 HIGH (35.4% of alive)** | 🇷🇺 Russian-operated, Estonian shell | [trustname-evidence](https://github.com/phishdestroy/trustname-evidence) · [Live Report](https://phishdestroy.github.io/trustname-evidence/) |
+| 2 | **Trustname.com / Fewmoretaps OÜ** | #4318 | 18,719 | **3,292 HIGH (35.4% of alive)** | 🇷🇺 Russian-operated, Estonian shell | [trustname-evidence](https://github.com/phishdestroy/trustname-evidence) · [Live Report](https://phishdestroy.github.io/trustname-evidence/) |
 | 3 | **NameSilo, LLC** | #1479 | 5,653,085 | **122,152 HIGH (3.63%)** | 🇷🇺 Russian team members, suppression campaign | [namesilo-evidence](https://github.com/phishdestroy/namesilo-evidence) · [Live Report](https://phishdestroy.github.io/namesilo-evidence/) |
 
 </details>
@@ -543,7 +543,7 @@ This investigation is part of a series documenting ICANN-accredited registrars t
 
 ### Russian Presence — CEO OSINT
 
-**Helen Ho**, the CEO of NiceNIC, is directly associated with the email `support@nicenic.net`, which appears registered across multiple Russian-language platforms. She maintains an active **VKontakte (VK) account** under the handle:
+**Helen Ho**, the CEO of NiceNIC, is directly associated with the email `support@nicenic.net`, which appears to be registered on multiple Russian-language platforms. She maintains an active **VKontakte (VK) account** under the handle:
 
 > **`nicenic_global`** — [vk.com](https://vk.com)
 
@@ -554,10 +554,11 @@ Helen Ho's VK account is subscribed to the community **«Типичный мош
 The CEO of an ICANN-accredited registrar, subscribed to a scammer community on a Russian social network, with followers who are active fraud operators using her registrar's services — is not an ambiguous data point. It is a documented conflict of interest at the executive level.
 
 **Additional key facts:**
-- Russia was the **#2 hosting country** in NICENIC's zone in the June 2026 scan: 3,113 deployed domains (8.5%); see Top Hosting Countries above for the current daily figure
+- Russia was the **#2 hosting country** in NiceNIC's zone in the June 2026 scan: 3,113 deployed domains (8.5%); see Top Hosting Countries above for the current daily figure
 - NiceNIC is the preferred registrar of **Russian-speaking fraud affiliate networks** — documented in leaked Telegram screenshots where network instructors explicitly recommend NiceNIC to affiliates
 - The **"Soulless"** scam network registered 1,200+ identical phishing sites via NiceNIC
-- NICENIC accepts **Bitcoin, Tether, Ethereum, Litecoin** — specifically to sever financial audit trails and enable anonymous registration
+- NiceNIC accepts **Bitcoin, Tether, Ethereum, Litecoin** — specifically to sever financial audit trails and enable anonymous registration
+
 ### “We Are Not Against Scamming”
 
 On **January 10, 2026**, a post appeared from a NiceNIC-attributed account stating:
@@ -568,13 +569,13 @@ NiceNIC subsequently claimed the account was “hacked” by a user named “Jul
 
 ### Documented Obstruction
 
-- **RAA §3.18.1 requires reasonable and prompt investigation and response** to abuse reports; §3.18.2 reserves its 24-hour review requirement for qualifying reports from specified authorities. NICENIC’s effective response is measured in weeks or is absent entirely.
-- NICENIC’s abuse system **forwards complaints directly to the registrants** (the criminals) rather than investigating independently — and accepts registrant denials at face value to close tickets.
+- **RAA §3.18.1 requires reasonable and prompt investigation and response** to abuse reports; §3.18.2 reserves its 24-hour review requirement for qualifying reports from specified authorities. NiceNIC’s effective response is measured in weeks or is absent entirely.
+- NiceNIC’s abuse system **forwards complaints directly to the registrants** (the criminals) rather than investigating independently — and accepts registrant denials at face value to close tickets.
 - Auto-responder templates claim “insufficient evidence” even when full forensic packages are submitted: screenshots, AI classification, WHOIS, live HTTP proof, financial transaction hashes.
 - **Trust Wallet heist (December 2025):** $8.5M stolen — infrastructure hosted on NiceNIC. Domains remained live post-report.
 - **Scattered Spider** lookalike domains for ransomware supply-chain attacks registered via NiceNIC.
-- NICENIC’s **phishing domain score: 1,141.74** — **326× higher** than the industry average of ~3.5.
-- **No public abuse transparency report** published by NICENIC for any reporting period.
+- NiceNIC’s **phishing domain score: 1,141.74** — **326× higher** than the industry average of ~3.5.
+- **No public abuse transparency report** published by NiceNIC for any reporting period.
 - **ICANN Contractual Compliance complaint filed.** NiceNIC’s continued accreditation depends on a process measured in months during which thousands of fraud domains remain live.
 - Direct requests with documented evidence: **systematically ignored.**
 
@@ -586,7 +587,7 @@ NiceNIC subsequently claimed the account was “hacked” by a user named “Jul
 | 📰 DecodeCybercrime | [“NiceNIC: The Leading Bulletproof Domain Registrar Enabling Global Cybercrime”](https://decodecybercrime.com/nicenic-the-leading-bulletproof-domain-registrar-enabling-global-cybercrime/) |
 | 📰 PhishDestroy.io | [nicenic-real — Full investigation](https://phishdestroy.io/nicenic-real) |
 
-> *“NICENIC’s abuse response SLA is effectively infinite. This investigation makes it finite.”*
+> *“NiceNIC’s abuse response SLA is effectively infinite. This investigation makes it finite.”*
 
 </details>
 
@@ -611,13 +612,13 @@ Automated detection, classification, and public disclosure of domain abuse infra
 
 [phishdestroy.io](https://phishdestroy.io) · [GitHub](https://github.com/phishdestroy) · [LEGAL.md](LEGAL.md) · TLP:CLEAR
 
-*"NICENIC's abuse response SLA is effectively infinite — we've made it finite."*
+*"NiceNIC's abuse response SLA is effectively infinite — we've made it finite."*
 
 **MIT License · TLP:CLEAR · June 2026**
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
