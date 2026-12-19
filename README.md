@@ -49,14 +49,14 @@
 > 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-19`
 
 <table align="center"><tr>
-<td align="center"><b>📦 Domains tracked</b><br/><strong>406,186</strong></td>
-<td align="center"><b>💰 Est. annual value</b><br/><strong>$2,890,935</strong></td>
+<td align="center"><b>📦 Domains tracked</b><br/><strong>407,274</strong></td>
+<td align="center"><b>💰 Est. annual value</b><br/><strong>$2,900,414</strong></td>
 </tr><tr>
 <td align="center"><b>📡 Deployed</b><br/><strong>38.1%</strong></td>
 <td align="center"><b>✅ IOC classified</b><br/><strong>71,028</strong> (65,600 HIGH)</td>
 </tr><tr>
-<td align="center"><b>⚡ Registered ≤7d</b><br/><strong>1.2%</strong></td>
-<td align="center"><b>🕵️ Serial regs</b><br/><strong>141</strong></td>
+<td align="center"><b>⚡ Registered ≤7d</b><br/><strong>1.4%</strong></td>
+<td align="center"><b>🕵️ Serial regs</b><br/><strong>144</strong></td>
 </tr></table>
 
 <details>
@@ -66,43 +66,43 @@
 
 | TLD | Count | Avg reg→expiry | Est. annual value |
 |:--|--:|--:|--:|
-| `.com` | 189,750 | 591d | $1,705,852 |
-| `.icu` | 42,458 | 369d | $42,033 |
-| `.vip` | 28,461 | 376d | $142,020 |
-| `.xyz` | 19,308 | 414d | $28,769 |
-| `.net` | 14,169 | 712d | $141,548 |
-| `.sbs` | 13,404 | 380d | $66,886 |
-| `.live` | 13,055 | 392d | $130,419 |
-| `.info` | 12,455 | 425d | $49,695 |
-| `.pro` | 9,907 | 391d | $79,157 |
-| `.cfd` | 9,131 | 399d | $45,564 |
+| `.com` | 190,144 | 592d | $1,709,395 |
+| `.icu` | 42,485 | 369d | $42,060 |
+| `.vip` | 28,395 | 376d | $141,691 |
+| `.xyz` | 19,386 | 414d | $28,885 |
+| `.net` | 14,240 | 711d | $142,258 |
+| `.sbs` | 13,494 | 380d | $67,335 |
+| `.live` | 13,088 | 393d | $130,749 |
+| `.info` | 12,500 | 426d | $49,875 |
+| `.pro` | 9,948 | 392d | $79,485 |
+| `.cfd` | 9,195 | 400d | $45,883 |
 
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████      5,711 (25.2%)
-NL  ██████████████░░░░      4,637 (20.4%)
-DE  █████░░░░░░░░░░░░░      1,817 (8.0%)
+US  ██████████████████      5,751 (25.1%)
+NL  ██████████████░░░░      4,784 (20.9%)
+DE  █████░░░░░░░░░░░░░      1,809 (7.9%)
 CN  ███░░░░░░░░░░░░░░░      1,140 (5.0%)
-RU  ██░░░░░░░░░░░░░░░░        860 (3.8%)
-HK  ██░░░░░░░░░░░░░░░░        820 (3.6%)
-SE  █░░░░░░░░░░░░░░░░░        595 (2.6%)
-MD  █░░░░░░░░░░░░░░░░░        482 (2.1%)
+RU  ██░░░░░░░░░░░░░░░░        878 (3.8%)
+HK  ██░░░░░░░░░░░░░░░░        828 (3.6%)
+SE  █░░░░░░░░░░░░░░░░░        600 (2.6%)
+MD  █░░░░░░░░░░░░░░░░░        479 (2.1%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-11-04` | 1,849 | **25.0×** 🚨 |
-| `2026-10-07` | 1,843 | **24.9×** 🚨 |
-| `2026-09-16` | 1,811 | **24.5×** 🚨 |
+| `2026-11-04` | 1,850 | **25.0×** 🚨 |
+| `2026-10-07` | 1,844 | **24.9×** 🚨 |
+| `2026-09-16` | 1,812 | **24.5×** 🚨 |
 | `2026-10-12` | 1,745 | **23.6×** 🚨 |
-| `2026-10-08` | 1,595 | **21.6×** 🚨 |
+| `2026-10-08` | 1,596 | **21.5×** 🚨 |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`official (2,612)` &middot; `login (1,892)` &middot; `wallet (1,770)` &middot; `claim (1,739)` &middot; `coinbase (1,718)` &middot; `secure (1,378)` &middot; `ledger (1,218)` &middot; `crypto (1,187)` &middot; `support (1,180)` &middot; `trust (1,176)` &middot; `connect (1,126)` &middot; `swap (1,122)` &middot; `update (1,081)` &middot; `token (1,038)` &middot; `kraken (900)`
+`official (2,613)` &middot; `login (1,892)` &middot; `wallet (1,774)` &middot; `claim (1,739)` &middot; `coinbase (1,719)` &middot; `secure (1,386)` &middot; `ledger (1,221)` &middot; `crypto (1,196)` &middot; `trust (1,184)` &middot; `support (1,182)` &middot; `connect (1,132)` &middot; `swap (1,123)` &middot; `update (1,082)` &middot; `token (1,041)` &middot; `kraken (914)`
 
 ### 🕵️ Top Serial Registrants — 50 emails with ≥5 domains
 
