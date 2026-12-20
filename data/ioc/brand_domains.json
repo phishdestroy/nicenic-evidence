@@ -306,6 +306,7 @@
       "appnexus-login.site",
       "appsecure-login.com",
       "appsecure-login.info",
+      "appsecure-rbclogin.com",
       "aresbet-newlogin.vip",
       "aresbet-trlogin.vip",
       "aresbet2026login.vip",
@@ -402,8 +403,7 @@
       "betnanologin.live",
       "betnisgoldlogin.vip",
       "betoffice-loginnew.vip",
-      "betoffice-newlogin.vip",
-      "betofficelogin.info"
+      "betoffice-newlogin.vip"
     ],
     "wallet": [
       "114229-wallet.com",
@@ -914,7 +914,6 @@
       "148275coinbase.com",
       "149561coinbase.com",
       "151847coinbase.com",
-      "152942coinbase.com",
       "153750coinbase.com",
       "154829coinbase.com",
       "156743coinbase.com",
@@ -959,6 +958,7 @@
       "182712-coinbase.com",
       "182931coinbase.com",
       "183119coinbase.com",
+      "183271coinbase.com",
       "183622coinbase.com",
       "18397coinbase.com",
       "184529coinbase.com",
@@ -1076,6 +1076,7 @@
       "appsecure-chase.info",
       "appsecure-login.com",
       "appsecure-login.info",
+      "appsecure-rbclogin.com",
       "appsecure.live",
       "appsecuredkbservice.com",
       "appsid-secure.info",
@@ -1113,6 +1114,7 @@
       "bmobusiness-securelogin.com",
       "bmoconnectsecure.com",
       "bmoliveagentsecure-eform.info",
+      "bmosecure-signin.com",
       "bmosecure-webportal.com",
       "bmosecure2025.com",
       "bmosecure2fa.com",
@@ -1209,9 +1211,7 @@
       "crypsecurenode.com",
       "cryptocomsecure.com",
       "cuofco-secure.com",
-      "currentsupportintorevenuesecurepayfun.info",
-      "cx14577-secure.info",
-      "cyclenetixsecure-endpoint.app"
+      "currentsupportintorevenuesecurepayfun.info"
     ],
     "ledger": [
       "01-ledger.com",
@@ -1251,6 +1251,7 @@
       "182941-ledger.com",
       "183403ledger.com",
       "190612ledger.com",
+      "192221-ledger.com",
       "192482-ledger.com",
       "194827-ledger.com",
       "1949129-ledger.com",
@@ -1266,6 +1267,7 @@
       "31949129-ledger.com",
       "3241266-ledger.com",
       "324233-ledger.com",
+      "3249239-ledger.com",
       "3294291-ledger.com",
       "3295932-ledger.com",
       "3409263-ledger.com",
@@ -1411,9 +1413,7 @@
       "axion-ledger.net",
       "backup01-ledger.com",
       "barossaledger.pro",
-      "barringtonledger.com",
-      "be-ledger.com",
-      "binance-ledger.com"
+      "barringtonledger.com"
     ],
     "crypto": [
       "002271-crypto.com",
@@ -1483,7 +1483,6 @@
       "294167-crypto.com",
       "294198-crypto.com",
       "294531-crypto.com",
-      "294717-crypto.com",
       "295354us-crypto.com",
       "296315-crypto.com",
       "298135-crypto.com",
@@ -1615,7 +1614,8 @@
       "928414-crypto.com",
       "928503-crypto.com",
       "936714-crypto.com",
-      "94738help-secure-crypto.com"
+      "94738help-secure-crypto.com",
+      "949837crypto.com"
     ],
     "trust": [
       "1trusted.live",
@@ -1638,7 +1638,6 @@
       "am1-trustwallet.com",
       "americanbktrust.icu",
       "aml-bot-trust.com",
-      "aml-trust-info.com",
       "aml-trusts.com",
       "amlchecktrust.com",
       "amltrust.info",
@@ -1817,7 +1816,8 @@
       "frandsenbktrust.icu",
       "frandsenbtrust.icu",
       "frandsentrust.icu",
-      "fundtrusty.com"
+      "fundtrusty.com",
+      "galabet-trusted.com"
     ],
     "support": [
       "029250-support.com",
@@ -1827,6 +1827,7 @@
       "1-royalbankcustomersupport.com",
       "1115605-g-support.com",
       "1bitcoin-support.net",
+      "1passwords-support.cc",
       "1rbonlineportal-support.com",
       "1scolinksupport.com",
       "2025aus-centrasupport.info",
@@ -2018,8 +2019,7 @@
       "chasesupportline.com",
       "chasetreasuryhelpsupport.com",
       "chasetreasurylivesupport.com",
-      "chasetreasurysupport.com",
-      "chatingsupport.live"
+      "chasetreasurysupport.com"
     ],
     "connect": [
       "0nline-2025at0connect.digital",
@@ -2068,6 +2068,7 @@
       "australiat-lncome-grantconnect.digital",
       "australservice-auconnect.net",
       "auth-connect-api2726.xyz",
+      "auth-connect-api481.xyz",
       "auth-connect.xyz",
       "auth-connect4205.com",
       "authscotiaconnect.com",
@@ -2102,6 +2103,7 @@
       "bybit-connectwallet.com",
       "callbackconnection.xyz",
       "casconnecter.com",
+      "case-review-disconnect-ledger.com",
       "casibom-connect.icu",
       "cbc-businessconnect.com",
       "cbcbuisnesconnect.icu",
@@ -2219,9 +2221,7 @@
       "connect-latchpay.com",
       "connect-layer3.com",
       "connect-lighter.xyz",
-      "connect-link20.com",
-      "connect-link276.com",
-      "connect-link64633.xyz"
+      "connect-link20.com"
     ],
     "swap": [
       "0x0-token-swap.com",
@@ -2289,6 +2289,7 @@
       "appunicswap.com",
       "apt-swap.pro",
       "aptosswap.ink",
+      "aptosswap.pw",
       "arb-swap.xyz",
       "arbirtumswap.pro",
       "arbswaps.app",
@@ -2422,8 +2423,7 @@
       "cuvreswap.pro",
       "cuvreswap.trade",
       "cwoswap.pro",
-      "dai-swap.exchange",
-      "dailyswap.org"
+      "dai-swap.exchange"
     ],
     "update": [
       "0nlineupdate.info",
@@ -2780,7 +2780,6 @@
       "cointokenprice.xyz",
       "collectibles-token.com",
       "compensation-laptoptoken.com",
-      "confidentailtoken.com",
       "confidentaltoken.com",
       "confidentiatoken.com",
       "confidentiltoken.com",
@@ -2827,7 +2826,8 @@
       "empresas-netcash-bbva-token.com",
       "enrollrtoken.world",
       "eo-token.com",
-      "es-bbva-token-movil-es-net.cash"
+      "es-bbva-token-movil-es-net.cash",
+      "es-bbva-token-movil-net.cash"
     ],
     "kraken": [
       "076261-kraken.com",
@@ -2838,6 +2838,7 @@
       "109281-kraken.com",
       "10kraken.cc",
       "1124kraken.com",
+      "11kraken.cc",
       "12546-kraken.com",
       "125551kraken.com",
       "12692-kraken.com",
@@ -2858,6 +2859,7 @@
       "18288-kraken.com",
       "18473kraken.com",
       "1872361-kraken.com",
+      "188432-kraken.com",
       "189281kraken.com",
       "18kraken.cc",
       "192338kraken.com",
@@ -2867,6 +2869,7 @@
       "195237kraken.com",
       "195772kraken.com",
       "19954-kraken.com",
+      "19kraken.cc",
       "1kraken.cc",
       "201392-kraken.com",
       "207268-kraken.com",
@@ -2888,37 +2891,61 @@
       "274117kraken.com",
       "276592-kraken.com",
       "279423kraken.com",
+      "27kraken.cc",
       "283907kraken.com",
       "285720kraken.com",
       "289211-kraken.com",
       "28kraken.cc",
+      "29kraken.cc",
       "2kraken.cc",
       "2kraken2.com",
       "2krn-kraken.com",
+      "3-kraken.cc",
       "3-kraken.com",
       "302671kraken.com",
       "30kraken.cc",
+      "31kraken.cc",
       "32kraken.cc",
       "336470-kraken.com",
       "339969kraken.com",
+      "33kraken.cc",
       "34535-kraken.com",
+      "34kraken.cc",
       "352861kraken.com",
+      "35kraken.cc",
+      "36kraken.cc",
+      "37kraken.cc",
       "385173kraken.com",
+      "38kraken.cc",
       "394821-kraken.com",
       "395821-kraken.com",
+      "39kraken.cc",
+      "3kraken.cc",
       "409383kraken.com",
+      "40kraken.cc",
       "412791kraken.com",
+      "41kraken.cc",
       "429758kraken.com",
+      "42kraken.cc",
+      "43kraken.cc",
+      "44kraken.cc",
+      "45kraken.cc",
       "462847kraken.com",
       "464820kraken.com",
       "472188-kraken.com",
       "472188kraken.com",
       "475123-krakenportal.com",
+      "47kraken.cc",
       "481663kraken.com",
       "4827193-kraken.com",
+      "48kraken.cc",
       "493522-kraken.com",
+      "49kraken.cc",
+      "4kraken.cc",
       "4kraken.com",
+      "50kraken.cc",
       "512928kraken.com",
+      "51kraken.cc",
       "537814kraken.com",
       "549389kraken.com",
       "574441kraken.com",
@@ -3002,34 +3029,7 @@
       "call-kraken.com",
       "care-kraken.com",
       "case-kraken.com",
-      "caseid-kraken.com",
-      "caseportal-kraken.com",
-      "casino-kraken.cc",
-      "check-kraken.com",
-      "clienthelp-kraken.com",
-      "confirm-kraken.com",
-      "consumer-kraken.com",
-      "continue-kraken.com",
-      "cover-kraken.com",
-      "crypto-kraken.com",
-      "customersupport-kraken.com",
-      "cxkraken.com",
-      "darknet-kraken.cc",
-      "dashboard-kraken.com",
-      "delay-kraken.com",
-      "devices-kraken.com",
-      "direct-kraken.com",
-      "disconnect-kraken.com",
-      "domain-kraken.com",
-      "drinkkraken.com",
-      "enter-kraken-market.com",
-      "enterkrakenmarket.com",
-      "eric-kraken.com",
-      "ericwakefield-kraken.com",
-      "error-kraken.com",
-      "fraud-kraken.com",
-      "go2kraken.xyz",
-      "guidance-kraken.com"
+      "caseid-kraken.com"
     ],
     "account": [
       "1win-2026bestaccount.com",
@@ -3179,7 +3179,6 @@
       "accountmygov-activity.info",
       "accountnotice-x.com",
       "accountportalupdate.com",
-      "accountpulse-autorisation591826.com",
       "accountpulserupdate.com",
       "accountrecover-google.com",
       "accountrecovery-crypto.com",
@@ -3231,7 +3230,8 @@
       "accountsgoogie.com",
       "accountshelpkraken.com",
       "accountsingoogle.com",
-      "accountsintuit.info"
+      "accountsintuit.info",
+      "accountslogingoolge.com"
     ],
     "verify": [
       "3347-login-verify.online",
@@ -3317,6 +3317,7 @@
       "cratosroyalbet-2026verify.com",
       "creator-verify.live",
       "creatorsverifycenter.com",
+      "creatorsverifyform.com",
       "creatorsverifyportal.com",
       "crypto-verify.net",
       "cuofcolorado-verify.com",
@@ -3432,8 +3433,7 @@
       "nabconnectliveverify.com",
       "nabconnectverify.com",
       "nabconnectverifyme.com",
-      "nabconnectverifyportal.com",
-      "nabcustomerlogin-verify.com"
+      "nabconnectverifyportal.com"
     ],
     "vault": [
       "1password-vault.info",
@@ -3555,6 +3555,7 @@
       "corevaultro.live",
       "coupon-vault.com",
       "couponvault.vip",
+      "crepsvault.com",
       "crestvaultshire.net",
       "crypto-vault.finance",
       "crypto-vault.ltd",
@@ -3616,6 +3617,7 @@
       "fuzzyvault.info",
       "garnetvaultmark.live",
       "gasless-suite-vault.sbs",
+      "gatevault.info",
       "getvaulted.digital",
       "gigavault-paradex.trade",
       "globaldocvault.com",
@@ -3633,9 +3635,7 @@
       "help-vault-crypto.com",
       "hovaro-vaultix.com",
       "hovaro-vaultix.net",
-      "hulk-vault.cc",
-      "hulkvault.biz",
-      "hulkvault.info"
+      "hulk-vault.cc"
     ],
     "solana": [
       "1coinofsolana.com",
@@ -4001,6 +4001,7 @@
       "device-bridge.pub",
       "dexrpbridge.live",
       "direct-bridge8267.com",
+      "droidbridge.com",
       "dubridgee.net",
       "edbridge.pro",
       "efficientbridgehub.site",
@@ -4038,8 +4039,7 @@
       "growthbridge2u-contactsupport.com",
       "growthbridge2u.live",
       "gstaffbridge.com",
-      "guardrailbridgehub.cfd",
-      "healthbridge.live"
+      "guardrailbridgehub.cfd"
     ]
   }
 }
