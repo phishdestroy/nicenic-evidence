@@ -102,7 +102,7 @@ MD  █░░░░░░░░░░░░░░░░░        465 (2.0%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`official (2,616)` &middot; `login (1,906)` &middot; `wallet (1,781)` &middot; `claim (1,736)` &middot; `coinbase (1,716)` &middot; `secure (1,393)` &middot; `ledger (1,232)` &middot; `crypto (1,196)` &middot; `trust (1,187)` &middot; `support (1,187)` &middot; `connect (1,136)` &middot; `swap (1,120)` &middot; `update (1,086)` &middot; `token (1,039)` &middot; `kraken (942)`
+`official (2,616)` &middot; `login (1,906)` &middot; `wallet (1,781)` &middot; `claim (1,736)` &middot; `coinbase (1,716)` &middot; `secure (1,393)` &middot; `ledger (1,232)` &middot; `crypto (1,196)` &middot; `support (1,187)` &middot; `trust (1,187)` &middot; `connect (1,136)` &middot; `swap (1,120)` &middot; `update (1,086)` &middot; `token (1,039)` &middot; `kraken (942)`
 
 ### 🕵️ Top Serial Registrants — 50 emails with ≥5 domains
 

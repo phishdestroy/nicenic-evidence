@@ -34635,7 +34635,7 @@
   ],
   "total_new_all_time": 552118,
   "total_domains": 408845,
-  "new_since_last_fetch": 2231,
+  "new_since_last_fetch": 0,
   "fetch_log": [
     {
       "date": "2026-11-01",
@@ -35198,8 +35198,8 @@
     "secure": 1393,
     "ledger": 1232,
     "crypto": 1196,
-    "trust": 1187,
     "support": 1187,
+    "trust": 1187,
     "connect": 1136,
     "swap": 1120,
     "update": 1086,
