@@ -35085,12 +35085,12 @@
   },
   "catch_age_buckets": {
     "same_day": 0,
-    "within_week": 5846,
-    "within_month": 21099,
-    "older": 380329
+    "within_week": 5169,
+    "within_month": 20897,
+    "older": 381208
   },
-  "avg_catch_age_days": 300,
-  "fresh_pct": 1.4,
+  "avg_catch_age_days": 301,
+  "fresh_pct": 1.3,
   "burst_days": [
     {
       "date": "2026-11-04",
@@ -35202,8 +35202,8 @@
   },
   "unranked_pct": 99.6,
   "ranked_count": 1509,
-  "correlation_count": 24204,
+  "correlation_count": 24220,
   "correlation_pct": 5.9,
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "latest_reg": "2026-12-18"
 }
