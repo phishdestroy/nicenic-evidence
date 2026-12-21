@@ -4,7 +4,7 @@
   "registrants": [
     {
       "email": "info@stroykatalog.ru",
-      "count": 59,
+      "count": 56,
       "domains": [
         "kraken2trfqodidvlh4aa337cpzfrhdlfldhve5nf7njhumwr7instadc.com",
         "kraken3yvbvzmhytnrnuhsy772i6dfobofu652e27f5hx6y5cpj7rgydc.com",
@@ -13,9 +13,6 @@
         "kraken6gf6o4rxewycqwjgfchzgxyfeoj5xafqbfm4vgvyaig2vmxvydc.com",
         "kraken7jmgt7yhhe2c4iyilthnhcugfylcztsdhh7otrr6jgd.com",
         "kraken7jmgt7yhhe2c4iyilthnhcugfylcztsdhh7otrr6jgdw667pqdc.com",
-        "krakenportal.net",
-        "krakenprime.net",
-        "krekan-site.com",
         "krkn-marketplace.live",
         "mega2o2nde2gzktxse2fesqpyfeoma72qmvk3fcip2l3uv3tbn5mad.com",
         "mega2olipdgn3zpmm6fjcl2jfeweyy7gjuzrs3mja7nkdu7lfyd.com",
@@ -237,8 +234,9 @@
     },
     {
       "email": "support@stake.com",
-      "count": 46,
+      "count": 47,
       "domains": [
+        "aeonix.network",
         "droptheboss.org",
         "redeem-stake.com",
         "stake-ar-casino.com",
@@ -632,8 +630,9 @@
     },
     {
       "email": "disputes@egis-adr.com",
-      "count": 35,
+      "count": 36,
       "domains": [
+        "5gringos-br.com",
         "5gringostop-de.com",
         "7bitcasinos-canada.com",
         "bitkingzplay-au.com",
@@ -712,7 +711,7 @@
     },
     {
       "email": "support@caser.gg",
-      "count": 32,
+      "count": 31,
       "domains": [
         "1caser.net",
         "2caser.com",
@@ -738,7 +737,6 @@
         "ccaseer.com",
         "ccaserr.com",
         "ccasser.com",
-        "ceser.net",
         "cs2caser.com",
         "cscaser.com",
         "getcaser.com",
@@ -750,7 +748,7 @@
     },
     {
       "email": "marketing@caser.gg",
-      "count": 32,
+      "count": 31,
       "domains": [
         "1caser.net",
         "2caser.com",
@@ -776,7 +774,6 @@
         "ccaseer.com",
         "ccaserr.com",
         "ccasser.com",
-        "ceser.net",
         "cs2caser.com",
         "cscaser.com",
         "getcaser.com",
@@ -907,13 +904,13 @@
         "dragonia-kazino.com",
         "dragonia-vip.com",
         "dragoniacasinosavis.com",
+        "dragoniacasinosfr.com",
         "dragoniacasinoshu.com",
         "dragoniaeu.com",
         "dragoniagem-fr.com",
         "dragoniamax-pl.com",
         "dragonias-it.com",
         "dragoniatop-de.com",
-        "dragoniatop-quebec.com",
         "dragoniavip-cz.com",
         "dragoniawin-ca.com",
         "dragoniawin-gr.com",
@@ -926,40 +923,6 @@
         "proton1985.com",
         "vapelikit.com",
         "virtus3-projekti.com"
-      ]
-    },
-    {
-      "email": "support@lizaro.com",
-      "count": 28,
-      "domains": [
-        "2026casino.vip",
-        "au-lizarocasino.com",
-        "directartactionuk.com",
-        "giftedpurl.com",
-        "lizaro-casino-gb.net",
-        "lizaro-casino-official-uk.com",
-        "lizaro-gambling-official-site.com",
-        "lizaro-gambling-site.com",
-        "lizaro-italy.com",
-        "lizaro-poland.com",
-        "lizaroar.com",
-        "lizarobet-gr.com",
-        "lizarocasino-uk.pro",
-        "lizarofrance.com",
-        "lizarogames-ar.com",
-        "lizarogames-ca.com",
-        "lizarohu.com",
-        "lizarohungary.com",
-        "lizarois.com",
-        "lizaros-uk.com",
-        "lizarotop-cz.com",
-        "lizarotop-quebec.com",
-        "lizarouk.net",
-        "lizarovip-de.com",
-        "lizarowin-au.com",
-        "lizarowin-pl.com",
-        "mrmathias.com",
-        "uk-lizarocasino.net"
       ]
     },
     {
@@ -993,6 +956,38 @@
         "yukon-gold-casinos-nz.com",
         "yukongoldcasinos-canada.com",
         "yukongoldz.com"
+      ]
+    },
+    {
+      "email": "support@lizaro.com",
+      "count": 26,
+      "domains": [
+        "2026casino.vip",
+        "au-lizarocasino.com",
+        "directartactionuk.com",
+        "giftedpurl.com",
+        "lizaro-casino-gb.net",
+        "lizaro-casino-official-uk.com",
+        "lizaro-italy.com",
+        "lizaro-poland.com",
+        "lizaroar.com",
+        "lizarobet-gr.com",
+        "lizarocasino-uk.pro",
+        "lizarofrance.com",
+        "lizarogames-ar.com",
+        "lizarogames-ca.com",
+        "lizarohu.com",
+        "lizarohungary.com",
+        "lizarois.com",
+        "lizaros-uk.com",
+        "lizarotop-cz.com",
+        "lizarotop-quebec.com",
+        "lizarouk.net",
+        "lizarovip-de.com",
+        "lizarowin-au.com",
+        "lizarowin-pl.com",
+        "mrmathias.com",
+        "uk-lizarocasino.net"
       ]
     },
     {
@@ -1211,6 +1206,36 @@
       ]
     },
     {
+      "email": "support@qscpeptide.net",
+      "count": 24,
+      "domains": [
+        "dropshippeptide.com",
+        "peptidestackz.com",
+        "qsc-asia.com",
+        "qsc-australia.com",
+        "qsc-colombia.com",
+        "qsc-ghana.com",
+        "qsc-hgh.com",
+        "qsc-hungary.com",
+        "qsc-indonesia.com",
+        "qsc-ireland.com",
+        "qsc-kenya.com",
+        "qsc-lithuania.com",
+        "qsc-nz.com",
+        "qsc-peru.com",
+        "qsc-philippines.com",
+        "qsc-romania.com",
+        "qsc-saudiarabia.com",
+        "qsc-slovakia.com",
+        "qsc-southafrica.com",
+        "qscpeptide.net",
+        "qscpeptidelab.com",
+        "qscpharma.com",
+        "qscreviews.com",
+        "think-steroids.com"
+      ]
+    },
+    {
       "email": "support@elvisluck.com",
       "count": 24,
       "domains": [
@@ -1420,35 +1445,6 @@
       ]
     },
     {
-      "email": "certria@gaminglicences.com",
-      "count": 23,
-      "domains": [
-        "21bitwin-br.com",
-        "arlequincasinogame-fr.com",
-        "asinowin-au.com",
-        "azurcasinofortuna-es.com",
-        "bitdreamswin-de.com",
-        "casinolowin-fr.com",
-        "cheryfr.com",
-        "cobracasino-br.com",
-        "cocoacasino-br.com",
-        "db-bets.com",
-        "fafabetvip-au.com",
-        "fafabetwin-au.com",
-        "kasinonicau.com",
-        "katsugames-au.com",
-        "katsuspin-au.com",
-        "playfinagames-au.com",
-        "playfinaslot-au.com",
-        "rivalogem-uk.com",
-        "rivalospin-cl.com",
-        "rivalouk.com",
-        "rokubetwin-pt.com",
-        "slot10-uk.com",
-        "wettenlive-de.com"
-      ]
-    },
-    {
       "email": "admin@minashiro.net",
       "count": 22,
       "domains": [
@@ -1530,6 +1526,34 @@
         "zenledgerxrp.live",
         "zenledgr-tea.live",
         "zenlledger.live"
+      ]
+    },
+    {
+      "email": "certria@gaminglicences.com",
+      "count": 22,
+      "domains": [
+        "21bitwin-br.com",
+        "arlequincasinogame-fr.com",
+        "asinowin-au.com",
+        "azurcasinofortuna-es.com",
+        "bitdreamswin-de.com",
+        "cheryfr.com",
+        "cobracasino-br.com",
+        "cocoacasino-br.com",
+        "db-bets.com",
+        "fafabetvip-au.com",
+        "fafabetwin-au.com",
+        "kasinonicau.com",
+        "katsugames-au.com",
+        "katsuspin-au.com",
+        "playfinagames-au.com",
+        "playfinaslot-au.com",
+        "rivalogem-uk.com",
+        "rivalospin-cl.com",
+        "rivalouk.com",
+        "rokubetwin-pt.com",
+        "slot10-uk.com",
+        "wettenlive-de.com"
       ]
     },
     {
@@ -1723,6 +1747,31 @@
       ]
     },
     {
+      "email": "support@slotsvader.com",
+      "count": 19,
+      "domains": [
+        "casino-slotsvader-portugal.com",
+        "play-slotsvader-norway.com",
+        "play-slotsvader-portugal.com",
+        "playslotsvaderfi.com",
+        "slots-vader-norway.com",
+        "slots-vader-portugal.com",
+        "slotsvader-kaszino-hu.info",
+        "slotsvader-norway.net",
+        "slotsvader-portugal.net",
+        "slotsvader.guru",
+        "slotsvaderbonuslatvia.com",
+        "slotsvadercasinohr.com",
+        "slotsvaderepl.com",
+        "slotsvaderfi.com",
+        "slotsvaderfinland.com",
+        "slotsvaderhr.com",
+        "slotsvaderswiss.com",
+        "win-slotsvader-norway.com",
+        "win-slotsvader-portugal.com"
+      ]
+    },
+    {
       "email": "support@upgrader.best",
       "count": 19,
       "domains": [
@@ -1745,55 +1794,6 @@
         "uppggrader.com",
         "upupgrader.com",
         "uupgrader.com"
-      ]
-    },
-    {
-      "email": "marketing@upgrader.best",
-      "count": 19,
-      "domains": [
-        "ugprader.com",
-        "ugrader.com",
-        "upegrader.com",
-        "upgader.com",
-        "upgarder.net",
-        "upggrader.com",
-        "upgraader.com",
-        "upgradder.com",
-        "upgraderco.com",
-        "upgraderit.com",
-        "upgraderme.com",
-        "upgraderr.net",
-        "upgradeur.com",
-        "upgradr.net",
-        "upgraer.com",
-        "upgrrader.com",
-        "uppggrader.com",
-        "upupgrader.com",
-        "uupgrader.com"
-      ]
-    },
-    {
-      "email": "support@highspin.com",
-      "count": 18,
-      "domains": [
-        "australian-fine-wines.com",
-        "canoubijoux.com",
-        "fietsbronwater.com",
-        "globeanswer.com",
-        "high-spin-uk.com",
-        "highspin-fr.net",
-        "highspin-france.com",
-        "highspin-greece.com",
-        "highspin-netherlands.com",
-        "highspin-nl.net",
-        "highspincasino-fr.com",
-        "highspincasino-nl.com",
-        "jacksonsprayfoaminsulation.com",
-        "la-maison-bulle.com",
-        "retroemotion.com",
-        "stichtingbeulah.com",
-        "uk-highspin1.com",
-        "veggieviews.com"
       ]
     }
   ]
