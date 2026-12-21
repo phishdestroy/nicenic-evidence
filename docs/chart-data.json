@@ -35096,12 +35096,12 @@
   },
   "catch_age_buckets": {
     "same_day": 0,
-    "within_week": 6547,
-    "within_month": 20913,
-    "older": 381385
+    "within_week": 5879,
+    "within_month": 20679,
+    "older": 382287
   },
-  "avg_catch_age_days": 300,
-  "fresh_pct": 1.6,
+  "avg_catch_age_days": 301,
+  "fresh_pct": 1.4,
   "burst_days": [
     {
       "date": "2026-11-04",
@@ -35198,8 +35198,8 @@
     "secure": 1393,
     "ledger": 1232,
     "crypto": 1196,
-    "support": 1187,
     "trust": 1187,
+    "support": 1187,
     "connect": 1136,
     "swap": 1120,
     "update": 1086,
@@ -35213,8 +35213,8 @@
   },
   "unranked_pct": 99.6,
   "ranked_count": 1502,
-  "correlation_count": 24186,
+  "correlation_count": 24190,
   "correlation_pct": 5.9,
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "latest_reg": "2026-12-19"
 }

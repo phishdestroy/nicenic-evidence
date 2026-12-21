@@ -46,7 +46,7 @@
 
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-20`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-21`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>408,845</strong></td>
@@ -55,7 +55,7 @@
 <td align="center"><b>📡 Deployed</b><br/><strong>38.2%</strong></td>
 <td align="center"><b>✅ IOC classified</b><br/><strong>71,028</strong> (65,600 HIGH)</td>
 </tr><tr>
-<td align="center"><b>⚡ Registered ≤7d</b><br/><strong>1.6%</strong></td>
+<td align="center"><b>⚡ Registered ≤7d</b><br/><strong>1.4%</strong></td>
 <td align="center"><b>🕵️ Serial regs</b><br/><strong>145</strong></td>
 </tr></table>
 
@@ -102,7 +102,7 @@ MD  █░░░░░░░░░░░░░░░░░        465 (2.0%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`official (2,616)` &middot; `login (1,906)` &middot; `wallet (1,781)` &middot; `claim (1,736)` &middot; `coinbase (1,716)` &middot; `secure (1,393)` &middot; `ledger (1,232)` &middot; `crypto (1,196)` &middot; `support (1,187)` &middot; `trust (1,187)` &middot; `connect (1,136)` &middot; `swap (1,120)` &middot; `update (1,086)` &middot; `token (1,039)` &middot; `kraken (942)`
+`official (2,616)` &middot; `login (1,906)` &middot; `wallet (1,781)` &middot; `claim (1,736)` &middot; `coinbase (1,716)` &middot; `secure (1,393)` &middot; `ledger (1,232)` &middot; `crypto (1,196)` &middot; `trust (1,187)` &middot; `support (1,187)` &middot; `connect (1,136)` &middot; `swap (1,120)` &middot; `update (1,086)` &middot; `token (1,039)` &middot; `kraken (942)`
 
 ### 🕵️ Top Serial Registrants — 50 emails with ≥5 domains
 
