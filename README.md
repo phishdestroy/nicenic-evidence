@@ -49,13 +49,13 @@
 > 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-23`
 
 <table align="center"><tr>
-<td align="center"><b>📦 Domains tracked</b><br/><strong>409,587</strong></td>
-<td align="center"><b>💰 Est. annual value</b><br/><strong>$2,919,291</strong></td>
+<td align="center"><b>📦 Domains tracked</b><br/><strong>410,079</strong></td>
+<td align="center"><b>💰 Est. annual value</b><br/><strong>$2,929,529</strong></td>
 </tr><tr>
-<td align="center"><b>📡 Deployed</b><br/><strong>38.3%</strong></td>
+<td align="center"><b>📡 Deployed</b><br/><strong>38.4%</strong></td>
 <td align="center"><b>✅ IOC classified</b><br/><strong>71,028</strong> (65,600 HIGH)</td>
 </tr><tr>
-<td align="center"><b>⚡ Registered ≤7d</b><br/><strong>1.2%</strong></td>
+<td align="center"><b>⚡ Registered ≤7d</b><br/><strong>1.4%</strong></td>
 <td align="center"><b>🕵️ Serial regs</b><br/><strong>144</strong></td>
 </tr></table>
 
@@ -66,58 +66,58 @@
 
 | TLD | Count | Avg reg→expiry | Est. annual value |
 |:--|--:|--:|--:|
-| `.com` | 190,637 | 592d | $1,713,827 |
-| `.icu` | 42,564 | 370d | $42,138 |
-| `.vip` | 28,315 | 376d | $141,292 |
-| `.xyz` | 19,460 | 413d | $28,995 |
-| `.net` | 14,215 | 710d | $142,008 |
-| `.sbs` | 13,546 | 379d | $67,595 |
-| `.live` | 13,151 | 394d | $131,378 |
-| `.info` | 12,596 | 427d | $50,258 |
-| `.pro` | 10,073 | 392d | $80,483 |
-| `.cfd` | 9,291 | 400d | $46,362 |
+| `.com` | 190,406 | 592d | $1,711,750 |
+| `.icu` | 42,552 | 370d | $42,126 |
+| `.vip` | 28,262 | 376d | $141,027 |
+| `.xyz` | 19,423 | 412d | $28,940 |
+| `.net` | 14,197 | 710d | $141,828 |
+| `.sbs` | 13,572 | 380d | $67,724 |
+| `.live` | 13,159 | 395d | $131,458 |
+| `.info` | 12,609 | 428d | $50,310 |
+| `.pro` | 10,122 | 392d | $80,875 |
+| `.cfd` | 9,289 | 401d | $46,352 |
 
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████      5,953 (25.9%)
-NL  ██████████████░░░░      4,749 (20.7%)
-DE  █████░░░░░░░░░░░░░      1,758 (7.7%)
-CN  ███░░░░░░░░░░░░░░░      1,138 (5.0%)
-RU  ██░░░░░░░░░░░░░░░░        923 (4.0%)
-HK  ██░░░░░░░░░░░░░░░░        875 (3.8%)
-SE  █░░░░░░░░░░░░░░░░░        612 (2.7%)
-BG  █░░░░░░░░░░░░░░░░░        458 (2.0%)
+US  ██████████████████      6,029 (26.1%)
+NL  ██████████████░░░░      4,691 (20.3%)
+DE  █████░░░░░░░░░░░░░      1,775 (7.7%)
+CN  ███░░░░░░░░░░░░░░░      1,140 (4.9%)
+RU  ██░░░░░░░░░░░░░░░░        938 (4.1%)
+HK  ██░░░░░░░░░░░░░░░░        874 (3.8%)
+SE  █░░░░░░░░░░░░░░░░░        618 (2.7%)
+BG  █░░░░░░░░░░░░░░░░░        480 (2.1%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-11-04` | 1,852 | **24.9×** 🚨 |
-| `2026-10-07` | 1,844 | **24.8×** 🚨 |
-| `2026-09-16` | 1,813 | **24.4×** 🚨 |
+| `2026-11-04` | 1,859 | **25.0×** 🚨 |
+| `2026-10-07` | 1,842 | **24.7×** 🚨 |
+| `2026-09-16` | 1,810 | **24.3×** 🚨 |
 | `2026-10-12` | 1,746 | **23.5×** 🚨 |
-| `2026-10-08` | 1,600 | **21.5×** 🚨 |
+| `2026-10-08` | 1,597 | **21.5×** 🚨 |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`official (2,618)` &middot; `login (1,891)` &middot; `wallet (1,777)` &middot; `claim (1,719)` &middot; `coinbase (1,704)` &middot; `secure (1,396)` &middot; `ledger (1,243)` &middot; `crypto (1,190)` &middot; `support (1,184)` &middot; `trust (1,183)` &middot; `connect (1,137)` &middot; `swap (1,111)` &middot; `update (1,087)` &middot; `kraken (1,043)` &middot; `token (1,035)`
+`official (2,613)` &middot; `login (1,876)` &middot; `wallet (1,782)` &middot; `claim (1,705)` &middot; `coinbase (1,692)` &middot; `secure (1,392)` &middot; `ledger (1,251)` &middot; `support (1,190)` &middot; `crypto (1,189)` &middot; `trust (1,186)` &middot; `connect (1,139)` &middot; `swap (1,112)` &middot; `update (1,095)` &middot; `kraken (1,051)` &middot; `token (1,033)`
 
 ### 🕵️ Top Serial Registrants — 50 emails with ≥5 domains
 
 | # | Registrant Email (redacted) | Domains |
 |--:|:--|--:|
 | 1 | `inf***@stroykatalog.ru` | **55** |
-| 2 | `sup***@mostbet.com` | **53** |
-| 3 | `sup***@winshark.com` | **49** |
-| 4 | `sup***@1win.social` | **48** |
-| 5 | `sup***@stake.com` | **47** |
-| 6 | `i***@mostbet.com` | **46** |
-| 7 | `sup***@dinodrop.org` | **45** |
-| 8 | `sup***@dinodrop.io` | **45** |
+| 2 | `sup***@dinodrop.org` | **53** |
+| 3 | `sup***@dinodrop.io` | **53** |
+| 4 | `sup***@mostbet.com` | **52** |
+| 5 | `sup***@winshark.com` | **49** |
+| 6 | `sup***@1win.social` | **48** |
+| 7 | `sup***@stake.com` | **47** |
+| 8 | `i***@mostbet.com` | **46** |
 | 9 | `sup***@anonymixer.com` | **43** |
-| 10 | `con***@57northhills.com` | **43** |
+| 10 | `sup***@qscpeptide.net` | **43** |
 
 ### 📥 Download Threat Intelligence
 
