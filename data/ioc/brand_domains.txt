@@ -410,6 +410,7 @@ wallet	2ici-wallet.com
 wallet	2ici-wallets.com
 wallet	aaml-trustwallet.com
 wallet	aave-desktopwalletinstaller.com
+wallet	abcwallet.me
 wallet	accept-wallet.com
 wallet	acces-digitalwallet.com
 wallet	ag-wallet.sbs
@@ -597,7 +598,6 @@ wallet	cake-wallet.vip
 wallet	cake-wallet.world
 wallet	cakedesktopwallet.com
 wallet	cakeswallet.app
-wallet	cakeswallet.com
 coinbase	002271-coinbase.com
 coinbase	002271coinbase.com
 coinbase	004925coinbase.com
@@ -656,7 +656,6 @@ coinbase	118507coinbase.com
 coinbase	118924coinbase.com
 coinbase	118925coinbase.com
 coinbase	118926coinbase.com
-coinbase	119414coinbase.com
 coinbase	119415coinbase.com
 coinbase	122795coinbase.com
 coinbase	122904coinbase.com
@@ -675,7 +674,6 @@ coinbase	129322coinbase.com
 coinbase	129626coinbase.com
 coinbase	131048coinbase.com
 coinbase	133750-coinbase.com
-coinbase	133781coinbase.com
 coinbase	134624-coinbase.com
 coinbase	13473coinbase.com
 coinbase	135951coinbase.com
@@ -798,6 +796,8 @@ coinbase	2035491-coinbase.com
 coinbase	205865coinbase.com
 coinbase	206142coinbase.com
 coinbase	207439coinbase.com
+coinbase	208648coinbase.com
+coinbase	209110coinbase.com
 claim	1inchclaim.live
 claim	1inchclaim.network
 claim	2025membershipclaim-costco.com
@@ -1157,7 +1157,6 @@ secure	cibcsecurehelp.com
 secure	cibcsecureidportal-authcibc.com
 secure	cibcsecureme.com
 secure	cibcsecureportal.com
-secure	cibcsecuresign.com
 secure	cibcsecurevalidation.com
 secure	cibcsecureverification.com
 secure	citi-secureportal.com
@@ -1198,6 +1197,7 @@ secure	cyclenetixsecure.app
 secure	cynergysecure.com
 secure	de-secure.app
 secure	de-securego.app
+secure	decentralized-secure-bank.com
 ledger	01-ledger.com
 ledger	0182778-ledger.com
 ledger	02-ledger.com
@@ -1362,6 +1362,7 @@ ledger	api-ledger.com
 ledger	app-download-ledger.com
 ledger	app-install-ledger.com
 ledger	app-installer-ledger.com
+ledger	app-keys-ledger.com
 ledger	app-ledger-co.com
 ledger	app-ledger-com.live
 ledger	app-ledger-live.com
@@ -1397,7 +1398,6 @@ ledger	authorize01-ledger.app
 ledger	authorize02-ledger.app
 ledger	awan-ledgerix.digital
 ledger	axion-ledger.com
-ledger	axion-ledger.net
 kraken	076261-kraken.com
 kraken	097414kraken.com
 kraken	098432-kraken.com
@@ -1730,7 +1730,6 @@ trust	citiprimetrust.com
 trust	claim-trust.app
 trust	claim-trust.trade
 trust	claim-trustwallet.app
-trust	claim-trustwallet.com
 trust	claim-trustwallet.live
 trust	claim-trustwallet.org
 trust	claims-trustwallet.app
@@ -1798,6 +1797,7 @@ trust	frandsenbktrust.icu
 trust	frandsenbtrust.icu
 trust	frandsentrust.icu
 trust	fundtrusty.com
+trust	galabet-trusted.com
 support	029250-support.com
 support	0myidsupportdesk.live
 support	0nlinesupport.info
@@ -1808,7 +1808,6 @@ support	1bitcoin-support.net
 support	1passwords-support.cc
 support	1rbonlineportal-support.com
 support	1scolinksupport.com
-support	2025aus-centrasupport.info
 support	2025contactsupportsession.com
 support	4183-support.com
 support	431089-support.com
@@ -1998,6 +1997,7 @@ support	chaseconnectsupport.com
 support	chasesupportclaim.com
 support	chasesupportdesk.com
 support	chasesupporthelp.com
+support	chasesupportline.com
 crypto	002271-crypto.com
 crypto	023471crypto.com
 crypto	033431-crypto.com
@@ -2354,7 +2354,6 @@ connect	connect-auth49830.xyz
 connect	connect-bestbuy.com
 connect	connect-binance.com
 connect	connect-bitpandaweb.com
-connect	connect-brevis.network
 connect	connect-bridge-online.com
 connect	connect-bridge90286.xyz
 connect	connect-cdn.com
@@ -2398,6 +2397,7 @@ connect	connect-link276.com
 connect	connect-link64633.xyz
 connect	connect-lobstarwilde.com
 connect	connect-lobsterwilde.com
+connect	connect-login-premium.com
 swap	0x0-token-swap.com
 swap	11amaswap.icu
 swap	11amaswap.run
@@ -2467,6 +2467,7 @@ swap	arbswaps.info
 swap	arbswaps.live
 swap	arcoss-swap.trade
 swap	ashswap.xyz
+swap	astraswap.io
 swap	ateswap.com
 swap	atlaswap.com
 swap	atomicswaps.net
@@ -2597,7 +2598,6 @@ swap	cwoswap.pro
 swap	dai-swap.exchange
 swap	dailyswap.org
 swap	dapps-uniswap.com
-swap	darkswap.fun
 update	0nlineupdate.info
 update	1337update.com
 update	1822tanupdate.info
@@ -3064,6 +3064,7 @@ account	account-passkey.com
 account	account-polymarket.com
 account	account-portal-coinbase.com
 account	account-portal.live
+account	account-portal.me
 account	account-presaerch.app
 account	account-primes.info
 account	account-protection-portal.com
@@ -3099,6 +3100,7 @@ account	account-support-robinhood.com
 account	account-support-trezor.com
 account	account-tempcover.com
 account	account-terms.com
+account	account-trezor.com
 account	account-unchained.com
 account	account-update-o2.com
 account	account-update-pdf.cc
@@ -3147,11 +3149,11 @@ account	accountportalupdate.com
 account	accountpulse-autorisation591826.com
 account	accountpulserupdate.com
 account	accountrecover-google.com
-account	accountrecovery-crypto.com
 account	accountrecovery.info
 account	accountrecovery.pro
 account	accountrecoveryservice.pro
 account	accountreview-crypto.com
+account	accountrevise.com
 account	accountrevisioncratax.com
 account	accounts-ads-google.com
 account	accounts-auth-drive.com
@@ -3196,8 +3198,6 @@ account	accountsgoogie.com
 account	accountsingoogle.com
 account	accountsintuit.info
 account	accountsmethods.online
-account	accountsmx.com
-account	accountsoaz.online
 verify	27791-secure-verify.store
 verify	3347-login-verify.online
 verify	450-auth-verify.com
@@ -3392,12 +3392,12 @@ verify	mica-verify-update.com
 verify	mica-verify.com
 verify	michaelverifyscotia.business
 verify	microsoftauthverify.com
-verify	mrtkngverify.com
 verify	myassessmentverify.info
 verify	myauincomeverify.info
 verify	myloginverify.com
 verify	n-s-verify.com
 verify	n26-verify.online
+verify	nabcallverify.com
 vault	1password-vault.info
 vault	81914-vault-gemini.com
 vault	84913-vault-gemini.com
@@ -3937,6 +3937,7 @@ bridge	coolkibridge.com
 bridge	crypto-bridge15406.xyz
 bridge	crypto-bridge8486.xyz
 bridge	cryptocardbridge.app
+bridge	cyberbridge-hq.com
 bridge	cybrobridge.com
 bridge	daibridge.net
 bridge	dapp-bridge113.xyz
@@ -3997,4 +3998,3 @@ bridge	flarenetworks-bridge.xyz
 bridge	flarenetworks-bridges.xyz
 bridge	flarenetworksbridge.xyz
 bridge	flarenetworksbridges.xyz
-bridge	focusbridge.digital

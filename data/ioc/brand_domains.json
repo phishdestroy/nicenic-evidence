@@ -418,6 +418,7 @@
       "2ici-wallets.com",
       "aaml-trustwallet.com",
       "aave-desktopwalletinstaller.com",
+      "abcwallet.me",
       "accept-wallet.com",
       "acces-digitalwallet.com",
       "ag-wallet.sbs",
@@ -604,8 +605,7 @@
       "cake-wallet.vip",
       "cake-wallet.world",
       "cakedesktopwallet.com",
-      "cakeswallet.app",
-      "cakeswallet.com"
+      "cakeswallet.app"
     ],
     "coinbase": [
       "002271-coinbase.com",
@@ -666,7 +666,6 @@
       "118924coinbase.com",
       "118925coinbase.com",
       "118926coinbase.com",
-      "119414coinbase.com",
       "119415coinbase.com",
       "122795coinbase.com",
       "122904coinbase.com",
@@ -685,7 +684,6 @@
       "129626coinbase.com",
       "131048coinbase.com",
       "133750-coinbase.com",
-      "133781coinbase.com",
       "134624-coinbase.com",
       "13473coinbase.com",
       "135951coinbase.com",
@@ -807,7 +805,9 @@
       "2035491-coinbase.com",
       "205865coinbase.com",
       "206142coinbase.com",
-      "207439coinbase.com"
+      "207439coinbase.com",
+      "208648coinbase.com",
+      "209110coinbase.com"
     ],
     "claim": [
       "1inchclaim.live",
@@ -1171,7 +1171,6 @@
       "cibcsecureidportal-authcibc.com",
       "cibcsecureme.com",
       "cibcsecureportal.com",
-      "cibcsecuresign.com",
       "cibcsecurevalidation.com",
       "cibcsecureverification.com",
       "citi-secureportal.com",
@@ -1211,7 +1210,8 @@
       "cyclenetixsecure.app",
       "cynergysecure.com",
       "de-secure.app",
-      "de-securego.app"
+      "de-securego.app",
+      "decentralized-secure-bank.com"
     ],
     "ledger": [
       "01-ledger.com",
@@ -1378,6 +1378,7 @@
       "app-download-ledger.com",
       "app-install-ledger.com",
       "app-installer-ledger.com",
+      "app-keys-ledger.com",
       "app-ledger-co.com",
       "app-ledger-com.live",
       "app-ledger-live.com",
@@ -1412,8 +1413,7 @@
       "authorize01-ledger.app",
       "authorize02-ledger.app",
       "awan-ledgerix.digital",
-      "axion-ledger.com",
-      "axion-ledger.net"
+      "axion-ledger.com"
     ],
     "kraken": [
       "076261-kraken.com",
@@ -1750,7 +1750,6 @@
       "claim-trust.app",
       "claim-trust.trade",
       "claim-trustwallet.app",
-      "claim-trustwallet.com",
       "claim-trustwallet.live",
       "claim-trustwallet.org",
       "claims-trustwallet.app",
@@ -1817,7 +1816,8 @@
       "frandsenbktrust.icu",
       "frandsenbtrust.icu",
       "frandsentrust.icu",
-      "fundtrusty.com"
+      "fundtrusty.com",
+      "galabet-trusted.com"
     ],
     "support": [
       "029250-support.com",
@@ -1830,7 +1830,6 @@
       "1passwords-support.cc",
       "1rbonlineportal-support.com",
       "1scolinksupport.com",
-      "2025aus-centrasupport.info",
       "2025contactsupportsession.com",
       "4183-support.com",
       "431089-support.com",
@@ -2019,7 +2018,8 @@
       "chaseconnectsupport.com",
       "chasesupportclaim.com",
       "chasesupportdesk.com",
-      "chasesupporthelp.com"
+      "chasesupporthelp.com",
+      "chasesupportline.com"
     ],
     "crypto": [
       "002271-crypto.com",
@@ -2380,7 +2380,6 @@
       "connect-bestbuy.com",
       "connect-binance.com",
       "connect-bitpandaweb.com",
-      "connect-brevis.network",
       "connect-bridge-online.com",
       "connect-bridge90286.xyz",
       "connect-cdn.com",
@@ -2423,7 +2422,8 @@
       "connect-link276.com",
       "connect-link64633.xyz",
       "connect-lobstarwilde.com",
-      "connect-lobsterwilde.com"
+      "connect-lobsterwilde.com",
+      "connect-login-premium.com"
     ],
     "swap": [
       "0x0-token-swap.com",
@@ -2495,6 +2495,7 @@
       "arbswaps.live",
       "arcoss-swap.trade",
       "ashswap.xyz",
+      "astraswap.io",
       "ateswap.com",
       "atlaswap.com",
       "atomicswaps.net",
@@ -2624,8 +2625,7 @@
       "cwoswap.pro",
       "dai-swap.exchange",
       "dailyswap.org",
-      "dapps-uniswap.com",
-      "darkswap.fun"
+      "dapps-uniswap.com"
     ],
     "update": [
       "0nlineupdate.info",
@@ -3098,6 +3098,7 @@
       "account-polymarket.com",
       "account-portal-coinbase.com",
       "account-portal.live",
+      "account-portal.me",
       "account-presaerch.app",
       "account-primes.info",
       "account-protection-portal.com",
@@ -3133,6 +3134,7 @@
       "account-support-trezor.com",
       "account-tempcover.com",
       "account-terms.com",
+      "account-trezor.com",
       "account-unchained.com",
       "account-update-o2.com",
       "account-update-pdf.cc",
@@ -3181,11 +3183,11 @@
       "accountpulse-autorisation591826.com",
       "accountpulserupdate.com",
       "accountrecover-google.com",
-      "accountrecovery-crypto.com",
       "accountrecovery.info",
       "accountrecovery.pro",
       "accountrecoveryservice.pro",
       "accountreview-crypto.com",
+      "accountrevise.com",
       "accountrevisioncratax.com",
       "accounts-ads-google.com",
       "accounts-auth-drive.com",
@@ -3229,9 +3231,7 @@
       "accountsgoogie.com",
       "accountsingoogle.com",
       "accountsintuit.info",
-      "accountsmethods.online",
-      "accountsmx.com",
-      "accountsoaz.online"
+      "accountsmethods.online"
     ],
     "verify": [
       "27791-secure-verify.store",
@@ -3428,12 +3428,12 @@
       "mica-verify.com",
       "michaelverifyscotia.business",
       "microsoftauthverify.com",
-      "mrtkngverify.com",
       "myassessmentverify.info",
       "myauincomeverify.info",
       "myloginverify.com",
       "n-s-verify.com",
-      "n26-verify.online"
+      "n26-verify.online",
+      "nabcallverify.com"
     ],
     "vault": [
       "1password-vault.info",
@@ -3979,6 +3979,7 @@
       "crypto-bridge15406.xyz",
       "crypto-bridge8486.xyz",
       "cryptocardbridge.app",
+      "cyberbridge-hq.com",
       "cybrobridge.com",
       "daibridge.net",
       "dapp-bridge113.xyz",
@@ -4038,8 +4039,7 @@
       "flarenetworks-bridge.xyz",
       "flarenetworks-bridges.xyz",
       "flarenetworksbridge.xyz",
-      "flarenetworksbridges.xyz",
-      "focusbridge.digital"
+      "flarenetworksbridges.xyz"
     ]
   }
 }
