@@ -1,11 +1,11 @@
 {
   "month": "2027-01",
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "total_domains": 411122,
   "total_revenue": 3059675.11,
   "avg_reg_days": 511,
   "deployment_rate": 41.2,
-  "fresh_pct": 1.2,
+  "fresh_pct": 1.0,
   "unranked_pct": 99.6,
   "correlation_pct": 5.5,
   "serial_registrants": 128,
